@@ -102,7 +102,8 @@
                 5800,
                 15000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.hits.0.webp"
             },
             {
               "name": {
@@ -115,7 +116,8 @@
                 "kk": "Sous-vide тауық филесі, салат қоспасы, қызанақ, кептірілген нан, пармезан",
                 "en": "Sous-vide chicken fillet, mixed greens, tomatoes, croutons, parmesan"
               },
-              "basePrice": 1900
+              "basePrice": 1900,
+              "photo": "images/main.hits.1.webp"
             },
             {
               "name": {
@@ -123,7 +125,8 @@
                 "kk": "BBQ сиыр қабырғасы",
                 "en": "BBQ beef ribs"
               },
-              "basePrice": 10000
+              "basePrice": 10000,
+              "photo": "images/main.hits.2.webp"
             }
           ]
         },
@@ -147,7 +150,8 @@
                 "en": "Carpaccio of bear, moose, deer, capercaillie and duck, parmesan."
               },
               "basePrice": 9700,
-              "tag": "new"
+              "tag": "new",
+              "photo": "images/main.cold.0.webp"
             },
             {
               "name": {
@@ -160,7 +164,8 @@
                 "kk": "Майшабақ, картоп, пияз, корнишондар, орамжапырақ",
                 "en": "Herring, potatoes, onion, gherkins, cabbage"
               },
-              "basePrice": 3900
+              "basePrice": 3900,
+              "photo": "images/main.cold.1.webp"
             },
             {
               "name": {
@@ -173,7 +178,8 @@
                 "kk": "Балғын қияр, қызанақ, болгар бұрышы, брынза және шөптер қоспасы",
                 "en": "Fresh cucumbers, tomatoes, bell pepper, brynza cheese and mixed herbs"
               },
-              "basePrice": 2900
+              "basePrice": 2900,
+              "photo": "images/main.cold.2.webp"
             },
             {
               "name": {
@@ -186,7 +192,8 @@
                 "kk": "Патиссондар, корнишондар, қызанақ, маринадталған саңырауқұлақ және ашытылған орамжапырақ",
                 "en": "Pattypan squash, gherkins, tomatoes, pickled mushrooms and sauerkraut"
               },
-              "basePrice": 3800
+              "basePrice": 3800,
+              "photo": "images/main.cold.3.webp"
             },
             {
               "name": {
@@ -199,7 +206,8 @@
                 "kk": "Багет, тұздалған сёмга, кептірілген қызанақ, зәйтүн және руккола",
                 "en": "Baguette, cured salmon, sun-dried tomatoes, olives and arugula"
               },
-              "basePrice": 3000
+              "basePrice": 3000,
+              "photo": "images/main.cold.4.webp"
             },
             {
               "name": {
@@ -212,7 +220,8 @@
                 "kk": "Лаваш, балқытылған ірімшік, тұздалған албырт балық, қияр, маракуйя тұздығы",
                 "en": "Lavash, cream cheese, cured salmon, cucumber, passion fruit sauce"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "photo": "images/main.cold.5.webp"
             }
           ]
         },
@@ -235,7 +244,8 @@
                 "kk": "Сиыр бауыры, тауық қанаттары, сарымсақты багет, чили аңшы шұжықтары, медальондар, пісірілген картоп",
                 "en": "Beef liver, chicken wings, garlic baguette, spicy hunter's sausages, medallions, baked potatoes"
               },
-              "basePrice": 14000
+              "basePrice": 14000,
+              "photo": "images/main.hot.0.webp"
             },
             {
               "name": {
@@ -243,7 +253,8 @@
                 "kk": "Темпура асшаяндары",
                 "en": "Shrimp tempura"
               },
-              "basePrice": 3900
+              "basePrice": 3900,
+              "photo": "images/main.hot.1.webp"
             },
             {
               "name": {
@@ -256,7 +267,8 @@
                 "kk": "Тортилья нандары, тауық төсі, қызанақ, жасыл пияз, Гауда ірімшігі",
                 "en": "Tortilla, chicken breast, tomatoes, green onion, Gouda cheese"
               },
-              "basePrice": 2650
+              "basePrice": 2650,
+              "photo": "images/main.hot.2.webp"
             },
             {
               "name": {
@@ -269,7 +281,8 @@
                 "kk": "Тортилья нандары, сиыр еті, жұмыртқа, қызанақ, жасыл пияз",
                 "en": "Tortilla, beef, egg, tomatoes, green onion"
               },
-              "basePrice": 3300
+              "basePrice": 3300,
+              "photo": "images/main.hot.3.webp"
             },
             {
               "name": {
@@ -282,7 +295,8 @@
                 "kk": "Ет, орамжапырақ, картоп және саңырауқұлақ салынған мини бәліштер (9 дана). Қаймақпен беріледі.",
                 "en": "Mini pies with meat, cabbage, potato and mushrooms (9 pcs). Served with sour cream."
               },
-              "basePrice": 2000
+              "basePrice": 2000,
+              "photo": "images/main.hot.4.webp"
             },
             {
               "name": {
@@ -296,7 +310,8 @@
                 "en": "Served with baked potatoes and cheese sticks"
               },
               "basePrice": 4600,
-              "tag": "hot"
+              "tag": "hot",
+              "photo": "images/main.hot.5.webp"
             },
             {
               "name": {
@@ -309,7 +324,8 @@
                 "kk": "Баклажан, цукини, моцарелла, пармезан, руккола, песто тұздығы",
                 "en": "Eggplant, zucchini, mozzarella, parmesan, arugula, pesto sauce"
               },
-              "basePrice": 3200
+              "basePrice": 3200,
+              "photo": "images/main.hot.6.webp"
             },
             {
               "name": {
@@ -330,7 +346,8 @@
                 "kk": "Жыртылған ет пен бұрышты брускетталар",
                 "en": "Bruschetta with pulled meat and peppers"
               },
-              "basePrice": 3600
+              "basePrice": 3600,
+              "photo": "images/main.hot.8.webp"
             },
             {
               "name": {
@@ -338,7 +355,8 @@
                 "kk": "Теңіз өнімдерінен соте",
                 "en": "Seafood sauté"
               },
-              "basePrice": 6500
+              "basePrice": 6500,
+              "photo": "images/main.hot.9.webp"
             }
           ]
         },
@@ -361,7 +379,8 @@
                 "kk": "Балапан тауық, ащы шұжықтар, ірімшік таяқшалары, картоп тілімдері, кептірілген нан.",
                 "en": "Chicken, spicy sausages, cheese sticks, potato wedges, croutons."
               },
-              "basePrice": 7000
+              "basePrice": 7000,
+              "photo": "images/main.beer.0.webp"
             },
             {
               "name": {
@@ -369,7 +388,8 @@
                 "kk": "Жержаңғақ",
                 "en": "Peanuts"
               },
-              "basePrice": 1000
+              "basePrice": 1000,
+              "photo": "images/main.beer.1.webp"
             },
             {
               "name": {
@@ -377,7 +397,8 @@
                 "kk": "Қуырылған бадам",
                 "en": "Roasted almonds"
               },
-              "basePrice": 1600
+              "basePrice": 1600,
+              "photo": "images/main.beer.2.webp"
             },
             {
               "name": {
@@ -390,7 +411,8 @@
                 "kk": "Тауық шарлары, брынзалы рулет, мойва",
                 "en": "Chicken balls, brynza roll, capelin"
               },
-              "basePrice": 2500
+              "basePrice": 2500,
+              "photo": "images/main.beer.3.webp"
             },
             {
               "name": {
@@ -403,7 +425,8 @@
                 "kk": "Құрғақ нан (40 г), жержаңғақ (60 г), сом тілімшелері (35 г), қуырылған бадам (50 г), пісте (60 г).",
                 "en": "Croutons (40 g), peanuts (60 g), catfish strips (35 g), roasted almonds (50 g), pistachios (60 g)."
               },
-              "basePrice": 4000
+              "basePrice": 4000,
+              "photo": "images/main.beer.4.webp"
             },
             {
               "name": {
@@ -416,7 +439,8 @@
                 "kk": "Сарымсақпен, коньякпен және лимон шырынымен қуырылған асшаяндар.",
                 "en": "Shrimp sautéed with garlic, cognac and lemon juice."
               },
-              "basePrice": 3200
+              "basePrice": 3200,
+              "photo": "images/main.beer.5.webp"
             },
             {
               "name": {
@@ -424,7 +448,8 @@
                 "kk": "Пісте",
                 "en": "Pistachios"
               },
-              "basePrice": 1800
+              "basePrice": 1800,
+              "photo": "images/main.beer.6.webp"
             },
             {
               "name": {
@@ -432,7 +457,8 @@
                 "kk": "Сарымсақты кептірілген нан",
                 "en": "Garlic croutons"
               },
-              "basePrice": 1000
+              "basePrice": 1000,
+              "photo": "images/main.beer.7.webp"
             },
             {
               "name": {
@@ -440,7 +466,8 @@
                 "kk": "Кептірілген сазан тілімдері",
                 "en": "Dried carp slices"
               },
-              "basePrice": 1600
+              "basePrice": 1600,
+              "photo": "images/main.beer.8.webp"
             },
             {
               "name": {
@@ -448,7 +475,8 @@
                 "kk": "Кептірілген сом тілімшелері",
                 "en": "Dried catfish strips"
               },
-              "basePrice": 1300
+              "basePrice": 1300,
+              "photo": "images/main.beer.9.webp"
             },
             {
               "name": {
@@ -492,7 +520,8 @@
                 "kk": "Қияр, қызанақ, зәйтүн, бадам, үй ірімшігі, көк, бальзамик.",
                 "en": "Cucumbers, tomatoes, olives, almonds, homemade cheese, herbs, balsamic."
               },
-              "basePrice": 2250
+              "basePrice": 2250,
+              "photo": "images/main.salads.0.webp"
             },
             {
               "name": {
@@ -505,7 +534,8 @@
                 "kk": "BBQ тұздығымен грильде қуырылған кабачок пен баклажан, салат қоспасы, шомыр, кептірілген қызанақ, сиыр филесі.",
                 "en": "Grilled zucchini and eggplant with BBQ sauce, mixed greens, radish, sun-dried tomatoes, beef tenderloin."
               },
-              "basePrice": 2800
+              "basePrice": 2800,
+              "photo": "images/main.salads.1.webp"
             },
             {
               "name": {
@@ -518,7 +548,8 @@
                 "kk": "Тәтті-қышқыл тұздықтағы қытырлақ баклажан, қызанақ, пияз, кинза",
                 "en": "Crispy eggplant in sweet and sour sauce, tomatoes, onion, cilantro"
               },
-              "basePrice": 2700
+              "basePrice": 2700,
+              "photo": "images/main.salads.2.webp"
             },
             {
               "name": {
@@ -531,7 +562,8 @@
                 "kk": "Черри қызанағы, қияр, зәйтүн, фета ірімшігі, грек тұздығы, қызыл пияз, балдыркөк, болгар бұрышы.",
                 "en": "Cherry tomatoes, cucumber, olives, feta, Greek dressing, red onion, celery, bell pepper."
               },
-              "basePrice": 2300
+              "basePrice": 2300,
+              "photo": "images/main.salads.3.webp"
             },
             {
               "name": {
@@ -544,7 +576,8 @@
                 "kk": "Үрме бұршақ, сиыр филесі, шампиньон, қияр, қызанақ, пияз, кинза және ақжелкен",
                 "en": "Beans, beef tenderloin, mushrooms, cucumber, tomatoes, onion, cilantro and parsley"
               },
-              "basePrice": 3000
+              "basePrice": 3000,
+              "photo": "images/main.salads.4.webp"
             },
             {
               "name": {
@@ -557,7 +590,8 @@
                 "kk": "Пісірілген қызылша, руккола, фета ірімшігі, асқабақ тұқымы.",
                 "en": "Roasted beet, arugula, feta, pumpkin seeds."
               },
-              "basePrice": 1800
+              "basePrice": 1800,
+              "photo": "images/main.salads.5.webp"
             },
             {
               "name": {
@@ -570,7 +604,8 @@
                 "kk": "Жолбарыс асшаяндары, салат қоспасы, руккола, черри қызанағы, апельсин еті, маракуйя тұздығы",
                 "en": "Tiger prawns, mixed greens, arugula, cherry tomatoes, orange segments, passion fruit sauce"
               },
-              "basePrice": 3000
+              "basePrice": 3000,
+              "photo": "images/main.salads.6.webp"
             },
             {
               "name": {
@@ -583,7 +618,8 @@
                 "kk": "Салат қоспасы, кальмар, сегізаяқ, асшаян, қияр, черри қызанағы, болгар бұрышы, шомыр, балдыркөк, кинза, цитрус тұздығы.",
                 "en": "Mixed greens, squid, octopus, shrimp, cucumbers, cherry tomatoes, bell pepper, radish, celery, cilantro, citrus sauce."
               },
-              "basePrice": 3800
+              "basePrice": 3800,
+              "photo": "images/main.salads.7.webp"
             },
             {
               "name": {
@@ -596,7 +632,8 @@
                 "kk": "Сиыр тілі салынған пісірілген рулет, брынза, күнжіт, салат қоспасы, руккола, черри, корнишондар, балдыркөк, шомыр",
                 "en": "Baked beef tongue roll, brynza, sesame, mixed greens, arugula, cherry tomatoes, gherkins, celery, radish"
               },
-              "basePrice": 2600
+              "basePrice": 2600,
+              "photo": "images/main.salads.8.webp"
             },
             {
               "name": {
@@ -609,7 +646,8 @@
                 "kk": "Sous-vide тауық филесі, салат қоспасы, қызанақ, кептірілген нан, пармезан",
                 "en": "Sous-vide chicken fillet, mixed greens, tomatoes, croutons, parmesan"
               },
-              "basePrice": 1900
+              "basePrice": 1900,
+              "photo": "images/main.salads.9.webp"
             },
             {
               "name": {
@@ -622,7 +660,8 @@
                 "kk": "Қуырылған сёмга, салат қоспасы, қызанақ, кептірілген нан, пармезан",
                 "en": "Pan-seared salmon, mixed greens, tomatoes, croutons, parmesan"
               },
-              "basePrice": 2800
+              "basePrice": 2800,
+              "photo": "images/main.salads.10.webp"
             },
             {
               "name": {
@@ -650,7 +689,8 @@
                 "en": "Polish borscht"
               },
               "basePrice": 2800,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.soups.0.webp"
             },
             {
               "name": {
@@ -658,7 +698,8 @@
                 "kk": "Саңырауқұлақ крем-сорпасы",
                 "en": "Cream of mushroom soup"
               },
-              "basePrice": 2000
+              "basePrice": 2000,
+              "photo": "images/main.soups.1.webp"
             },
             {
               "name": {
@@ -667,7 +708,8 @@
                 "en": "Meat solyanka"
               },
               "basePrice": 2350,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.soups.2.webp"
             },
             {
               "name": {
@@ -675,7 +717,8 @@
                 "kk": "Асшаянды ірімшік сорпасы",
                 "en": "Cheese soup with shrimp"
               },
-              "basePrice": 3800
+              "basePrice": 3800,
+              "photo": "images/main.soups.3.webp"
             },
             {
               "name": {
@@ -689,7 +732,8 @@
                 "en": "Pumpkin, grated ginger, garlic."
               },
               "basePrice": 1300,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.soups.4.webp"
             },
             {
               "name": {
@@ -697,7 +741,8 @@
                 "kk": "Дорадо балығынан уха",
                 "en": "Dorado fish soup"
               },
-              "basePrice": 3000
+              "basePrice": 3000,
+              "photo": "images/main.soups.5.webp"
             },
             {
               "name": {
@@ -706,7 +751,8 @@
                 "en": "Cream of lentil soup"
               },
               "basePrice": 1400,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.soups.6.webp"
             },
             {
               "name": {
@@ -714,7 +760,8 @@
                 "kk": "Ащы тай сорпасы",
                 "en": "Spicy Thai soup"
               },
-              "basePrice": 3100
+              "basePrice": 3100,
+              "photo": "images/main.soups.7.webp"
             }
           ]
         },
@@ -742,7 +789,8 @@
                 15000,
                 38000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.miratorg.0.webp"
             },
             {
               "name": {
@@ -755,7 +803,8 @@
                 18000,
                 36000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.miratorg.1.webp"
             },
             {
               "name": {
@@ -768,7 +817,8 @@
                 7600,
                 13000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.miratorg.2.webp"
             },
             {
               "name": {
@@ -781,7 +831,8 @@
                 12000,
                 21600
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.miratorg.3.webp"
             },
             {
               "name": {
@@ -794,7 +845,8 @@
                 10000,
                 17000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.miratorg.4.webp"
             },
             {
               "name": {
@@ -807,7 +859,8 @@
                 5800,
                 15000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.miratorg.5.webp"
             }
           ]
         },
@@ -835,7 +888,8 @@
                 8000,
                 15000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.kazbeef.0.webp"
             },
             {
               "name": {
@@ -848,7 +902,8 @@
                 7000,
                 10000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.kazbeef.1.webp"
             },
             {
               "name": {
@@ -856,7 +911,8 @@
                 "kk": "Бұзау еті медальондары",
                 "en": "Veal medallions"
               },
-              "basePrice": 7800
+              "basePrice": 7800,
+              "photo": "images/main.kazbeef.2.webp"
             },
             {
               "name": {
@@ -864,7 +920,8 @@
                 "kk": "Фланк",
                 "en": "Flank"
               },
-              "basePrice": 7000
+              "basePrice": 7000,
+              "photo": "images/main.kazbeef.3.webp"
             },
             {
               "name": {
@@ -877,7 +934,8 @@
                 10000,
                 15000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.kazbeef.4.webp"
             }
           ]
         },
@@ -900,7 +958,8 @@
                 "kk": "Рамп, сүйекті рибай, стриплойн, сиыр шұжығы, жүгері және гриль көкөністері",
                 "en": "Rump, bone-in ribeye, striploin, beef sausage, corn and grilled vegetables"
               },
-              "basePrice": 29000
+              "basePrice": 29000,
+              "photo": "images/main.sets.0.webp"
             },
             {
               "name": {
@@ -918,7 +977,8 @@
                 17000,
                 23000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.sets.1.webp"
             },
             {
               "name": {
@@ -931,7 +991,8 @@
                 "kk": "2 стейк: фланк және рамп",
                 "en": "2 steaks: flank and rump"
               },
-              "basePrice": 12500
+              "basePrice": 12500,
+              "photo": "images/main.sets.2.webp"
             },
             {
               "name": {
@@ -944,7 +1005,8 @@
                 "kk": "BBQ сиыр қабырғасы, бұқтырылған сиыр еті, хош иісті қозы қабырғасы. Картоп тілімдері, BBQ тұздығындағы саңырауқұлақтар",
                 "en": "BBQ beef ribs, slow-cooked beef, aromatic lamb rack. Potato wedges, mushrooms in BBQ sauce"
               },
-              "basePrice": 28100
+              "basePrice": 28100,
+              "photo": "images/main.sets.3.webp"
             },
             {
               "name": {
@@ -957,7 +1019,8 @@
                 "kk": "Стейктер сеті: фланк, Kazbeef рибайы, рамп, бұқтырылған сиыр еті. Жүгерімен, картоп крокеттерімен және 3 түрлі тұздықпен (кетчуп, барбекю және саңырауқұлақ) беріледі.",
                 "en": "Steak set: flank, Kazbeef ribeye, rump, slow-cooked beef. Served with corn, potato croquettes and 3 sauces (ketchup, barbecue and mushroom)."
               },
-              "basePrice": 36000
+              "basePrice": 36000,
+              "photo": "images/main.sets.4.webp"
             }
           ]
         },
@@ -980,7 +1043,8 @@
                 "kk": "Кілегей тұздығындағы сиыр филесі және шампиньондар чиабатта тоқашында, Kazbeef",
                 "en": "Beef tenderloin in cream sauce with mushrooms in a ciabatta bun, Kazbeef"
               },
-              "basePrice": 4400
+              "basePrice": 4400,
+              "photo": "images/main.meat.0.webp"
             },
             {
               "name": {
@@ -993,7 +1057,8 @@
                 "kk": "Қолмен туралған Kazbeef",
                 "en": "Hand-chopped Kazbeef"
               },
-              "basePrice": 5500
+              "basePrice": 5500,
+              "photo": "images/main.meat.1.webp"
             },
             {
               "name": {
@@ -1006,7 +1071,8 @@
                 "kk": "Мәрмәр сиыр етімен бұқтырылған көкөністер. Kazbeef",
                 "en": "Stewed vegetables with marbled beef. Kazbeef"
               },
-              "basePrice": 6200
+              "basePrice": 6200,
+              "photo": "images/main.meat.2.webp"
             },
             {
               "name": {
@@ -1014,7 +1080,8 @@
                 "kk": "Қозы рибайы",
                 "en": "Lamb ribeye"
               },
-              "basePrice": 8100
+              "basePrice": 8100,
+              "photo": "images/main.meat.3.webp"
             },
             {
               "name": {
@@ -1022,7 +1089,8 @@
                 "kk": "BBQ сиыр қабырғасы",
                 "en": "BBQ beef ribs"
               },
-              "basePrice": 10000
+              "basePrice": 10000,
+              "photo": "images/main.meat.4.webp"
             },
             {
               "name": {
@@ -1036,7 +1104,8 @@
                 "en": "Liver, hot chili pepper, bell pepper, onion, green beans in creamy oyster sauce"
               },
               "basePrice": 3350,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.meat.5.webp"
             },
             {
               "name": {
@@ -1050,7 +1119,8 @@
                 "en": "Kazbeef."
               },
               "basePrice": 3900,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.meat.6.webp"
             },
             {
               "name": {
@@ -1063,7 +1133,8 @@
                 "kk": "Сиыр филесі, сәбіз, баклажан, кабачок, қияр, қызанақ, чили, соя-устрица тұздығы. Kazbeef.",
                 "en": "Beef tenderloin, carrot, eggplant, zucchini, cucumber, tomatoes, chili, soy oyster sauce. Kazbeef."
               },
-              "basePrice": 3200
+              "basePrice": 3200,
+              "photo": "images/main.meat.7.webp"
             },
             {
               "name": {
@@ -1076,7 +1147,8 @@
                 "kk": "Жүгері және сарымсақ чипсімен беріледі",
                 "en": "Served with corn and garlic chips"
               },
-              "basePrice": 11500
+              "basePrice": 11500,
+              "photo": "images/main.meat.8.webp"
             },
             {
               "name": {
@@ -1089,7 +1161,8 @@
                 "kk": "Қой қабырғалары, болгар бұрышы, күнжіт тұқымы, терияки тұздығы",
                 "en": "Lamb ribs, bell pepper, sesame seeds, teriyaki sauce"
               },
-              "basePrice": 9000
+              "basePrice": 9000,
+              "photo": "images/main.meat.9.webp"
             },
             {
               "name": {
@@ -1097,7 +1170,8 @@
                 "kk": "Булгур қосылған сиыр котлеті",
                 "en": "Beef patty with bulgur"
               },
-              "basePrice": 3000
+              "basePrice": 3000,
+              "photo": "images/main.meat.10.webp"
             },
             {
               "name": {
@@ -1129,7 +1203,8 @@
                 "en": "Chicken Kyiv with mashed potatoes."
               },
               "basePrice": 2400,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.poultry.0.webp"
             },
             {
               "name": {
@@ -1137,7 +1212,8 @@
                 "kk": "Алтын түсті қытырлақ қабықтағы тауық филесі",
                 "en": "Golden crusted chicken fillet"
               },
-              "basePrice": 2800
+              "basePrice": 2800,
+              "photo": "images/main.poultry.1.webp"
             },
             {
               "name": {
@@ -1146,7 +1222,8 @@
                 "en": "Chicken curry"
               },
               "basePrice": 2500,
-              "note": "until15"
+              "note": "until15",
+              "photo": "images/main.poultry.2.webp"
             },
             {
               "name": {
@@ -1154,7 +1231,8 @@
                 "kk": "Песто тұздығы қосылған тауық филесі",
                 "en": "Chicken fillet with pesto sauce"
               },
-              "basePrice": 4300
+              "basePrice": 4300,
+              "photo": "images/main.poultry.3.webp"
             },
             {
               "name": {
@@ -1167,7 +1245,8 @@
                 "kk": "Жас картоп езбесі қосылған пісірілген балапан тауық.",
                 "en": "Roasted young chicken with crushed baby potatoes."
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "photo": "images/main.poultry.4.webp"
             }
           ]
         },
@@ -1185,7 +1264,8 @@
                 "kk": "Песто тұздығы қосылған сёмга",
                 "en": "Salmon with pesto sauce"
               },
-              "basePrice": 6600
+              "basePrice": 6600,
+              "photo": "images/main.fish.0.webp"
             },
             {
               "name": {
@@ -1198,7 +1278,8 @@
                 6000,
                 11000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.fish.1.webp"
             },
             {
               "name": {
@@ -1206,7 +1287,8 @@
                 "kk": "Кілегейлі уылдырық тұздығындағы грильдегі сёмга",
                 "en": "Grilled salmon in cream and caviar sauce"
               },
-              "basePrice": 6400
+              "basePrice": 6400,
+              "photo": "images/main.fish.2.webp"
             },
             {
               "name": {
@@ -1215,7 +1297,8 @@
                 "en": "Sea bass with spinach"
               },
               "basePrice": 3200,
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.fish.3.webp"
             },
             {
               "name": {
@@ -1223,7 +1306,8 @@
                 "kk": "Брокколи езбесі қосылған балық котлеті",
                 "en": "Fish cake with broccoli purée"
               },
-              "basePrice": 3000
+              "basePrice": 3000,
+              "photo": "images/main.fish.4.webp"
             },
             {
               "name": {
@@ -1236,7 +1320,8 @@
                 9000,
                 15000
               ],
-              "note": "per100"
+              "note": "per100",
+              "photo": "images/main.fish.5.webp"
             }
           ]
         },
@@ -1254,7 +1339,8 @@
                 "kk": "Мәрмәр сиыр етінен «қара шайба» бургері",
                 "en": "“Black puck” burger with marbled beef"
               },
-              "basePrice": 3800
+              "basePrice": 3800,
+              "photo": "images/main.burgers.0.webp"
             },
             {
               "name": {
@@ -1270,7 +1356,8 @@
                 "kk": "Тауық филесінен бургер",
                 "en": "Chicken fillet burger"
               },
-              "basePrice": 2500
+              "basePrice": 2500,
+              "photo": "images/main.burgers.2.webp"
             },
             {
               "name": {
@@ -1278,7 +1365,8 @@
                 "kk": "Шеф-бургер",
                 "en": "Chef’s burger"
               },
-              "basePrice": 4600
+              "basePrice": 4600,
+              "photo": "images/main.burgers.3.webp"
             },
             {
               "name": {
@@ -1286,7 +1374,8 @@
                 "kk": "Жыртылған сиыр етінен бургер",
                 "en": "Pulled beef burger"
               },
-              "basePrice": 4000
+              "basePrice": 4000,
+              "photo": "images/main.burgers.4.webp"
             }
           ]
         },
@@ -1304,7 +1393,8 @@
                 "kk": "Тауық шашлығы",
                 "en": "Chicken skewers"
               },
-              "basePrice": 2700
+              "basePrice": 2700,
+              "photo": "images/main.skewers.0.webp"
             },
             {
               "name": {
@@ -1312,7 +1402,8 @@
                 "kk": "Қой еті шашлығы",
                 "en": "Lamb skewers"
               },
-              "basePrice": 5000
+              "basePrice": 5000,
+              "photo": "images/main.skewers.1.webp"
             },
             {
               "name": {
@@ -1320,7 +1411,8 @@
                 "kk": "Сиыр еті шашлығы",
                 "en": "Beef skewers"
               },
-              "basePrice": 5000
+              "basePrice": 5000,
+              "photo": "images/main.skewers.2.webp"
             },
             {
               "name": {
@@ -1328,7 +1420,8 @@
                 "kk": "Үйрек филесінен шашлық",
                 "en": "Duck fillet skewers"
               },
-              "basePrice": 2500
+              "basePrice": 2500,
+              "photo": "images/main.skewers.3.webp"
             },
             {
               "name": {
@@ -1336,7 +1429,8 @@
                 "kk": "Грильдегі шашлықтар миксі",
                 "en": "Grilled skewer mix"
               },
-              "basePrice": 12500
+              "basePrice": 12500,
+              "photo": "images/main.skewers.4.webp"
             }
           ]
         },
@@ -1359,7 +1453,8 @@
                 "kk": "Маринадталған пиязбен, картоп тілімдерімен және бұқтырылған орамжапырақпен беріледі",
                 "en": "Served with pickled onion, potato wedges and stewed cabbage"
               },
-              "basePrice": 2400
+              "basePrice": 2400,
+              "photo": "images/main.sausages.0.webp"
             },
             {
               "name": {
@@ -1372,7 +1467,8 @@
                 "kk": "Маринадталған пиязбен, картоп тілімдерімен және бұқтырылған орамжапырақпен беріледі",
                 "en": "Served with pickled onion, potato wedges and stewed cabbage"
               },
-              "basePrice": 2300
+              "basePrice": 2300,
+              "photo": "images/main.sausages.1.webp"
             },
             {
               "name": {
@@ -1385,7 +1481,8 @@
                 "kk": "Маринадталған пиязбен, картоп тілімдерімен және бұқтырылған орамжапырақпен беріледі",
                 "en": "Served with pickled onion, potato wedges and stewed cabbage"
               },
-              "basePrice": 2200
+              "basePrice": 2200,
+              "photo": "images/main.sausages.2.webp"
             },
             {
               "name": {
@@ -1393,7 +1490,8 @@
                 "kk": "Гарнирі бар шұжықтар миксі",
                 "en": "Sausage mix with side"
               },
-              "basePrice": 6500
+              "basePrice": 6500,
+              "photo": "images/main.sausages.3.webp"
             }
           ]
         },
@@ -1411,7 +1509,8 @@
                 "kk": "Карбонара пастасы",
                 "en": "Pasta carbonara"
               },
-              "basePrice": 4200
+              "basePrice": 4200,
+              "photo": "images/main.pasta.0.webp"
             },
             {
               "name": {
@@ -1424,7 +1523,8 @@
                 "kk": "Тауық филесі және пармезан ірімшігі кілегейлі тұздықта",
                 "en": "Chicken fillet and parmesan in cream sauce"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "photo": "images/main.pasta.1.webp"
             },
             {
               "name": {
@@ -1432,7 +1532,8 @@
                 "kk": "Сёмга және песто тұздығы бар паста",
                 "en": "Pasta with salmon and pesto sauce"
               },
-              "basePrice": 4800
+              "basePrice": 4800,
+              "photo": "images/main.pasta.2.webp"
             },
             {
               "name": {
@@ -1445,7 +1546,8 @@
                 "kk": "Кальмар, асшаян, сегізаяқ",
                 "en": "Squid, shrimp, octopus"
               },
-              "basePrice": 5500
+              "basePrice": 5500,
+              "photo": "images/main.pasta.3.webp"
             },
             {
               "name": {
@@ -1458,7 +1560,8 @@
                 "kk": "Мәрмәр етімен (Kazbeef), шампиньондармен, кілегеймен және пармезан ірімшігімен паста.",
                 "en": "Pasta with marbled beef (Kazbeef), mushrooms, cream and parmesan."
               },
-              "basePrice": 3700
+              "basePrice": 3700,
+              "photo": "images/main.pasta.4.webp"
             },
             {
               "name": {
@@ -1471,7 +1574,8 @@
                 "kk": "Жолбарыс асшаяндары, қызанақ, пармезан, зәйтүн майы",
                 "en": "Tiger prawns, tomatoes, parmesan, olive oil"
               },
-              "basePrice": 3600
+              "basePrice": 3600,
+              "photo": "images/main.pasta.5.webp"
             }
           ]
         },
@@ -1494,7 +1598,8 @@
                 "kk": "Моцарелла, орегано, қызанақ",
                 "en": "Mozzarella, oregano, tomato"
               },
-              "basePrice": 4000
+              "basePrice": 4000,
+              "photo": "images/main.pizza.0.webp"
             },
             {
               "name": {
@@ -1507,7 +1612,8 @@
                 "kk": "Моцарелла, тауық филесі, зәйтүн, болгар бұрышы, руккола.",
                 "en": "Mozzarella, chicken fillet, olives, bell pepper, arugula."
               },
-              "basePrice": 4650
+              "basePrice": 4650,
+              "photo": "images/main.pizza.1.webp"
             },
             {
               "name": {
@@ -1520,7 +1626,8 @@
                 "kk": "Моцарелла, кабачок, болгар бұрышы, шампиньон, зәйтүн, песто тұздығы.",
                 "en": "Mozzarella, zucchini, bell pepper, mushrooms, olives, pesto sauce."
               },
-              "basePrice": 4200
+              "basePrice": 4200,
+              "photo": "images/main.pizza.2.webp"
             },
             {
               "name": {
@@ -1528,7 +1635,8 @@
                 "kk": "Саңырауқұлақ пен сиыр етті пицца",
                 "en": "Mushroom and beef pizza"
               },
-              "basePrice": 4950
+              "basePrice": 4950,
+              "photo": "images/main.pizza.3.webp"
             },
             {
               "name": {
@@ -1536,7 +1644,8 @@
                 "kk": "Тауық пен саңырауқұлақты пицца",
                 "en": "Chicken and mushroom pizza"
               },
-              "basePrice": 4500
+              "basePrice": 4500,
+              "photo": "images/main.pizza.4.webp"
             },
             {
               "name": {
@@ -1544,7 +1653,8 @@
                 "kk": "Сёмгалы пицца",
                 "en": "Salmon pizza"
               },
-              "basePrice": 6200
+              "basePrice": 6200,
+              "photo": "images/main.pizza.5.webp"
             },
             {
               "name": {
@@ -1552,7 +1662,8 @@
                 "kk": "Салями",
                 "en": "Salami"
               },
-              "basePrice": 5000
+              "basePrice": 5000,
+              "photo": "images/main.pizza.6.webp"
             },
             {
               "name": {
@@ -1565,7 +1676,8 @@
                 "kk": "Моцарелла, ысталған сиыр еті, корнишондар, болгар бұрышы, руккола, зәйтүн",
                 "en": "Mozzarella, smoked beef, gherkins, bell pepper, arugula, olives"
               },
-              "basePrice": 4950
+              "basePrice": 4950,
+              "photo": "images/main.pizza.7.webp"
             }
           ]
         },
@@ -1583,7 +1695,8 @@
                 "kk": "Жабайы күріш",
                 "en": "Wild rice"
               },
-              "basePrice": 1500
+              "basePrice": 1500,
+              "photo": "images/main.sides.0.webp"
             },
             {
               "name": {
@@ -1591,7 +1704,8 @@
                 "kk": "Бұқтырылған орамжапырақ",
                 "en": "Stewed cabbage"
               },
-              "basePrice": 650
+              "basePrice": 650,
+              "photo": "images/main.sides.1.webp"
             },
             {
               "name": {
@@ -1599,7 +1713,8 @@
                 "kk": "Картоп фри",
                 "en": "French fries"
               },
-              "basePrice": 950
+              "basePrice": 950,
+              "photo": "images/main.sides.2.webp"
             },
             {
               "name": {
@@ -1607,7 +1722,8 @@
                 "kk": "Картоп езбесі",
                 "en": "Mashed potatoes"
               },
-              "basePrice": 900
+              "basePrice": 900,
+              "photo": "images/main.sides.3.webp"
             },
             {
               "name": {
@@ -1615,7 +1731,8 @@
                 "kk": "Картоп тілімдері",
                 "en": "Potato wedges"
               },
-              "basePrice": 950
+              "basePrice": 950,
+              "photo": "images/main.sides.4.webp"
             },
             {
               "name": {
@@ -1623,7 +1740,8 @@
                 "kk": "Картоп крокеттері",
                 "en": "Potato croquettes"
               },
-              "basePrice": 1100
+              "basePrice": 1100,
+              "photo": "images/main.sides.5.webp"
             },
             {
               "name": {
@@ -1636,7 +1754,8 @@
                 "kk": "Сүтте пісірілген",
                 "en": "Boiled in milk"
               },
-              "basePrice": 1200
+              "basePrice": 1200,
+              "photo": "images/main.sides.6.webp"
             },
             {
               "name": {
@@ -1649,7 +1768,8 @@
                 "kk": "Картоп тілімдері, фри, ірімшік таяқшалары, пияз сақиналары",
                 "en": "Potato wedges, fries, cheese sticks, onion rings"
               },
-              "basePrice": 4000
+              "basePrice": 4000,
+              "photo": "images/main.sides.7.webp"
             },
             {
               "name": {
@@ -1657,7 +1777,8 @@
                 "kk": "Көкөніс гратені",
                 "en": "Vegetable gratin"
               },
-              "basePrice": 2100
+              "basePrice": 2100,
+              "photo": "images/main.sides.8.webp"
             },
             {
               "name": {
@@ -1665,7 +1786,8 @@
                 "kk": "Гриль көкөністері",
                 "en": "Grilled vegetables"
               },
-              "basePrice": 1400
+              "basePrice": 1400,
+              "photo": "images/main.sides.9.webp"
             },
             {
               "name": {
@@ -1673,7 +1795,8 @@
                 "kk": "Қуырылған шампиньондар",
                 "en": "Fried mushrooms"
               },
-              "basePrice": 1350
+              "basePrice": 1350,
+              "photo": "images/main.sides.10.webp"
             },
             {
               "name": {
@@ -1681,7 +1804,8 @@
                 "kk": "Қуырылған жасыл үрме бұршақ",
                 "en": "Sautéed green beans"
               },
-              "basePrice": 1050
+              "basePrice": 1050,
+              "photo": "images/main.sides.11.webp"
             },
             {
               "name": {
@@ -1689,7 +1813,8 @@
                 "kk": "Кілегейлі ыспанақ",
                 "en": "Creamed spinach"
               },
-              "basePrice": 1900
+              "basePrice": 1900,
+              "photo": "images/main.sides.12.webp"
             }
           ]
         },
@@ -1712,7 +1837,8 @@
                 "kk": "Тоқаштың 5 түрі.",
                 "en": "5 kinds of rolls."
               },
-              "basePrice": 400
+              "basePrice": 400,
+              "photo": "images/main.bakery.0.webp"
             },
             {
               "name": {
@@ -1720,7 +1846,8 @@
                 "kk": "Сарымсақты багет",
                 "en": "Garlic baguette"
               },
-              "basePrice": 600
+              "basePrice": 600,
+              "photo": "images/main.bakery.1.webp"
             }
           ]
         },
@@ -1841,7 +1968,8 @@
                 "kk": "Пісте-таңқурай меренгасы",
                 "en": "Pistachio-raspberry meringue"
               },
-              "basePrice": 1800
+              "basePrice": 1800,
+              "photo": "images/main.desserts.0.webp"
             },
             {
               "name": {
@@ -1849,7 +1977,8 @@
                 "kk": "Брауни",
                 "en": "Brownie"
               },
-              "basePrice": 1850
+              "basePrice": 1850,
+              "photo": "images/main.desserts.1.webp"
             },
             {
               "name": {
@@ -1857,7 +1986,8 @@
                 "kk": "Мұздатылған чизкейк",
                 "en": "Frozen cheesecake"
               },
-              "basePrice": 1200
+              "basePrice": 1200,
+              "photo": "images/main.desserts.2.webp"
             },
             {
               "name": {
@@ -1865,7 +1995,8 @@
                 "kk": "Балмұздақты алма штруделі",
                 "en": "Apple strudel with ice cream"
               },
-              "basePrice": 1300
+              "basePrice": 1300,
+              "photo": "images/main.desserts.3.webp"
             },
             {
               "name": {
@@ -1891,7 +2022,8 @@
                 "kk": "1 шар таңдауыңызша: шоколадты, кілегейлі, тұзды карамель.",
                 "en": "1 scoop of your choice: chocolate, sweet cream, salted caramel."
               },
-              "basePrice": 500
+              "basePrice": 500,
+              "photo": "images/main.desserts.5.webp"
             }
           ]
         }
@@ -2009,7 +2141,8 @@
                 "kk": "Жалбызды зімбір шайы",
                 "en": "Ginger tea with mint"
               },
-              "basePrice": 1600
+              "basePrice": 1600,
+              "photo": "images/bar.coffee-tea.10.webp"
             },
             {
               "name": {
@@ -2017,7 +2150,8 @@
                 "kk": "Жалбызды шырғанақ шайы",
                 "en": "Sea buckthorn tea with mint"
               },
-              "basePrice": 2200
+              "basePrice": 2200,
+              "photo": "images/bar.coffee-tea.11.webp"
             },
             {
               "name": {
@@ -2030,7 +2164,8 @@
                 "kk": "Таңдауыңызша: классикалық немесе гибискусты.",
                 "en": "Choose classic or with hibiscus."
               },
-              "basePrice": 1700
+              "basePrice": 1700,
+              "photo": "images/bar.coffee-tea.12.webp"
             },
             {
               "name": {
@@ -2038,7 +2173,8 @@
                 "kk": "Ташкент шайы",
                 "en": "Tashkent tea"
               },
-              "basePrice": 1600
+              "basePrice": 1600,
+              "photo": "images/bar.coffee-tea.13.webp"
             },
             {
               "name": {
@@ -2046,7 +2182,8 @@
                 "kk": "Жидекті шай",
                 "en": "Berry tea"
               },
-              "basePrice": 1600
+              "basePrice": 1600,
+              "photo": "images/bar.coffee-tea.14.webp"
             },
             {
               "name": {
@@ -2130,7 +2267,8 @@
                   "label": "0,33 {l}",
                   "basePrice": 850
                 }
-              ]
+              ],
+              "photo": "images/bar.soft-drinks.0.webp"
             },
             {
               "name": {
@@ -2143,7 +2281,8 @@
                 "kk": "0,5 л",
                 "en": "0.5 l"
               },
-              "basePrice": 1100
+              "basePrice": 1100,
+              "photo": "images/bar.soft-drinks.1.webp"
             },
             {
               "name": {
@@ -2222,7 +2361,8 @@
                   "label": "0,8 {l}",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "photo": "images/bar.soft-drinks.6.webp"
             },
             {
               "name": {
@@ -2235,7 +2375,8 @@
                 "kk": "Цитрус, манго-маракуйя, тропик, мохито, киви-ананас.",
                 "en": "Citrus, mango–passion fruit, tropical, mojito, kiwi-pineapple."
               },
-              "basePrice": 2550
+              "basePrice": 2550,
+              "photo": "images/bar.soft-drinks.7.webp"
             },
             {
               "name": {
@@ -2270,7 +2411,8 @@
                 "kk": "Таңдауыңызша: стандартты немесе қантсыз.",
                 "en": "Choose regular or sugar-free."
               },
-              "basePrice": 1100
+              "basePrice": 1100,
+              "photo": "images/bar.soft-drinks.9.webp"
             },
             {
               "name": {
@@ -2278,7 +2420,8 @@
                 "kk": "Schweppes",
                 "en": "Schweppes"
               },
-              "basePrice": 1100
+              "basePrice": 1100,
+              "photo": "images/bar.soft-drinks.10.webp"
             },
             {
               "name": {
@@ -2286,7 +2429,8 @@
                 "kk": "Сүт коктейльдері",
                 "en": "Milkshakes"
               },
-              "basePrice": 2050
+              "basePrice": 2050,
+              "photo": "images/bar.soft-drinks.11.webp"
             }
           ]
         },
@@ -2310,7 +2454,8 @@
                 "en": "A creamy caramel cocktail with aromatic rum and lemon freshness, a balance of sweet and citrus."
               },
               "basePrice": 2100,
-              "tag": "new"
+              "tag": "new",
+              "photo": "images/bar.cocktails.0.webp"
             },
             {
               "name": {
@@ -2337,7 +2482,8 @@
                 "kk": "Манго мен маракуйя езбесі қосылған просекко негізіндегі экзотикалық коктейль тропиктің шырынды дәмін көпіршікті түрде сыйлайды.",
                 "en": "An exotic prosecco cocktail with mango and passion fruit purée, a juicy taste of the tropics in sparkling form."
               },
-              "basePrice": 2500
+              "basePrice": 2500,
+              "photo": "images/bar.cocktails.2.webp"
             },
             {
               "name": {
@@ -2350,7 +2496,8 @@
                 "kk": "Martini bianco, Jack Daniel’s, морс, лимон.",
                 "en": "Martini bianco, Jack Daniel’s, berry juice, lemon."
               },
-              "basePrice": 2200
+              "basePrice": 2200,
+              "photo": "images/bar.cocktails.3.webp"
             },
             {
               "name": {
@@ -2363,7 +2510,8 @@
                 "kk": "Beefeater, Martini bitter, сироп, лимон шырыны.",
                 "en": "Beefeater, Martini bitter, syrup, lemon juice."
               },
-              "basePrice": 1700
+              "basePrice": 1700,
+              "photo": "images/bar.cocktails.4.webp"
             },
             {
               "name": {
@@ -2376,7 +2524,8 @@
                 "kk": "Көпіршікті просекко Martini Fiero-ның ашық ащылығы мен цитрус балғындығымен кездесетін жеңіл аперитив.",
                 "en": "A light aperitif where sparkling prosecco meets the bright bitterness and citrus freshness of Martini Fiero."
               },
-              "basePrice": 4100
+              "basePrice": 4100,
+              "photo": "images/bar.cocktails.5.webp"
             },
             {
               "name": {
@@ -2389,7 +2538,8 @@
                 "kk": "Absolut арағы, Cointreau, лимон шырыны, морс.",
                 "en": "Absolut vodka, Cointreau, lemon juice, berry juice."
               },
-              "basePrice": 2600
+              "basePrice": 2600,
+              "photo": "images/bar.cocktails.6.webp"
             },
             {
               "name": {
@@ -2415,7 +2565,8 @@
                 "kk": "Absolut, Cointreau, Beefeater, Bacardi Carta Blanca, Olmeca Blanco, Coca-Cola, лайм.",
                 "en": "Absolut, Cointreau, Beefeater, Bacardi Carta Blanca, Olmeca Blanco, Coca-Cola, lime."
               },
-              "basePrice": 4200
+              "basePrice": 4200,
+              "photo": "images/bar.cocktails.8.webp"
             },
             {
               "name": {
@@ -2454,7 +2605,8 @@
                 "kk": "Kahlua, Baileys, Cointreau.",
                 "en": "Kahlua, Baileys, Cointreau."
               },
-              "basePrice": 2400
+              "basePrice": 2400,
+              "photo": "images/bar.cocktails.11.webp"
             },
             {
               "name": {
@@ -2467,7 +2619,8 @@
                 "kk": "Bacardi, лайм, қант, сода және жалбыз.",
                 "en": "Bacardi, lime, sugar, soda and mint."
               },
-              "basePrice": 1900
+              "basePrice": 1900,
+              "photo": "images/bar.cocktails.12.webp"
             },
             {
               "name": {
@@ -2480,7 +2633,8 @@
                 "kk": "Martini Fiero, Schweppes.",
                 "en": "Martini Fiero, Schweppes."
               },
-              "basePrice": 3100
+              "basePrice": 3100,
+              "photo": "images/bar.cocktails.13.webp"
             },
             {
               "name": {
@@ -2493,7 +2647,8 @@
                 "kk": "Тониктің жеңіл ащылығы, джиннің хош иісі және лайм балғындығы бар классикалық сергітетін коктейль.",
                 "en": "A classic refreshing cocktail with the light bitterness of tonic, the aroma of gin and the freshness of lime."
               },
-              "basePrice": 2600
+              "basePrice": 2600,
+              "photo": "images/bar.cocktails.14.webp"
             },
             {
               "name": {
@@ -2506,7 +2661,8 @@
                 "kk": "Bacardi Carta Blanca, лайм, таңқурай езбесі.",
                 "en": "Bacardi Carta Blanca, lime, raspberry purée."
               },
-              "basePrice": 2000
+              "basePrice": 2000,
+              "photo": "images/bar.cocktails.15.webp"
             },
             {
               "name": {
@@ -2514,7 +2670,8 @@
                 "kk": "Қанды Мэри",
                 "en": "Bloody Mary"
               },
-              "basePrice": 2500
+              "basePrice": 2500,
+              "photo": "images/bar.cocktails.16.webp"
             }
           ]
         },
@@ -2537,7 +2694,8 @@
                 "kk": "Чилилік ақ құрғақ шарап",
                 "en": "Chilean dry white wine"
               },
-              "basePrice": 12300
+              "basePrice": 12300,
+              "photo": "images/bar.wine.0.webp"
             },
             {
               "name": {
@@ -2585,7 +2743,8 @@
                 "kk": "Францияның қызыл құрғақ шарабы",
                 "en": "French dry red wine"
               },
-              "basePrice": 18000
+              "basePrice": 18000,
+              "photo": "images/bar.wine.3.webp"
             },
             {
               "name": {
@@ -2607,7 +2766,8 @@
                   "label": "bottle",
                   "basePrice": 10800
                 }
-              ]
+              ],
+              "photo": "images/bar.wine.4.webp"
             },
             {
               "name": {
@@ -2669,7 +2829,8 @@
                   "label": "glass",
                   "basePrice": 2600
                 }
-              ]
+              ],
+              "photo": "images/bar.sparkling.0.webp"
             },
             {
               "name": {
@@ -2682,7 +2843,8 @@
                 "kk": "Италияның көпіршікті тәтті шарабы",
                 "en": "Italian sweet sparkling wine"
               },
-              "basePrice": 14400
+              "basePrice": 14400,
+              "photo": "images/bar.sparkling.1.webp"
             },
             {
               "name": {
@@ -2690,7 +2852,8 @@
                 "kk": "Lambrusco Rosso, Bianco",
                 "en": "Lambrusco Rosso, Bianco"
               },
-              "basePrice": 6500
+              "basePrice": 6500,
+              "photo": "images/bar.sparkling.2.webp"
             },
             {
               "name": {
@@ -2698,7 +2861,8 @@
                 "kk": "Lambrusco rosso",
                 "en": "Lambrusco rosso"
               },
-              "basePrice": 6500
+              "basePrice": 6500,
+              "photo": "images/bar.sparkling.3.webp"
             },
             {
               "name": {
@@ -2711,7 +2875,8 @@
                 "kk": "Тәтті ақ көпіршікті шарап",
                 "en": "Sweet white sparkling wine"
               },
-              "basePrice": 20000
+              "basePrice": 20000,
+              "photo": "images/bar.sparkling.4.webp"
             }
           ]
         },
@@ -2942,7 +3107,8 @@
                 "kk": "0,1 л",
                 "en": "0.1 l"
               },
-              "basePrice": 1500
+              "basePrice": 1500,
+              "photo": "images/bar.liqueurs.0.webp"
             },
             {
               "name": {
@@ -2950,7 +3116,8 @@
                 "kk": "MARTINI Fiero",
                 "en": "MARTINI Fiero"
               },
-              "basePrice": 1900
+              "basePrice": 1900,
+              "photo": "images/bar.liqueurs.1.webp"
             },
             {
               "name": {
@@ -2958,7 +3125,8 @@
                 "kk": "MARTINI Rosso",
                 "en": "MARTINI Rosso"
               },
-              "basePrice": 1300
+              "basePrice": 1300,
+              "photo": "images/bar.liqueurs.2.webp"
             },
             {
               "name": {
@@ -2966,7 +3134,8 @@
                 "kk": "MARTINI RISERVA Bitter",
                 "en": "MARTINI RISERVA Bitter"
               },
-              "basePrice": 2100
+              "basePrice": 2100,
+              "photo": "images/bar.liqueurs.3.webp"
             },
             {
               "name": {
@@ -2974,7 +3143,8 @@
                 "kk": "Baileys",
                 "en": "Baileys"
               },
-              "basePrice": 1800
+              "basePrice": 1800,
+              "photo": "images/bar.liqueurs.4.webp"
             },
             {
               "name": {
@@ -2982,7 +3152,8 @@
                 "kk": "Jägermeister",
                 "en": "Jägermeister"
               },
-              "basePrice": 1600
+              "basePrice": 1600,
+              "photo": "images/bar.liqueurs.5.webp"
             }
           ]
         },
@@ -3000,7 +3171,8 @@
                 "kk": "Арарат 5*",
                 "en": "Ararat 5*"
               },
-              "basePrice": 1400
+              "basePrice": 1400,
+              "photo": "images/bar.cognac.0.webp"
             },
             {
               "name": {
@@ -3008,7 +3180,8 @@
                 "kk": "Martell VSOP",
                 "en": "Martell VSOP"
               },
-              "basePrice": 4450
+              "basePrice": 4450,
+              "photo": "images/bar.cognac.1.webp"
             },
             {
               "name": {
@@ -3016,7 +3189,8 @@
                 "kk": "Martell VS",
                 "en": "Martell VS"
               },
-              "basePrice": 3400
+              "basePrice": 3400,
+              "photo": "images/bar.cognac.2.webp"
             },
             {
               "name": {
@@ -3024,7 +3198,8 @@
                 "kk": "Жеңіс",
                 "en": "Zhenis"
               },
-              "basePrice": 3300
+              "basePrice": 3300,
+              "photo": "images/bar.cognac.3.webp"
             }
           ]
         },
@@ -3042,7 +3217,8 @@
                 "kk": "BACARDI Carta Blanca",
                 "en": "BACARDI Carta Blanca"
               },
-              "basePrice": 1350
+              "basePrice": 1350,
+              "photo": "images/bar.rum.0.webp"
             },
             {
               "name": {
@@ -3050,7 +3226,8 @@
                 "kk": "BACARDI Carta Negra",
                 "en": "BACARDI Carta Negra"
               },
-              "basePrice": 1350
+              "basePrice": 1350,
+              "photo": "images/bar.rum.1.webp"
             },
             {
               "name": {
@@ -3058,7 +3235,8 @@
                 "kk": "OAKHEART",
                 "en": "OAKHEART"
               },
-              "basePrice": 1150
+              "basePrice": 1150,
+              "photo": "images/bar.rum.2.webp"
             }
           ]
         },
@@ -3076,7 +3254,8 @@
                 "kk": "Jameson",
                 "en": "Jameson"
               },
-              "basePrice": 1800
+              "basePrice": 1800,
+              "photo": "images/bar.whisky.0.webp"
             },
             {
               "name": {
@@ -3084,7 +3263,8 @@
                 "kk": "Jack Daniel’s",
                 "en": "Jack Daniel’s"
               },
-              "basePrice": 2250
+              "basePrice": 2250,
+              "photo": "images/bar.whisky.1.webp"
             },
             {
               "name": {
@@ -3092,7 +3272,8 @@
                 "kk": "Glenfiddich 12YO",
                 "en": "Glenfiddich 12YO"
               },
-              "basePrice": 4800
+              "basePrice": 4800,
+              "photo": "images/bar.whisky.2.webp"
             },
             {
               "name": {
@@ -3100,7 +3281,8 @@
                 "kk": "Glenlivet 12YO",
                 "en": "Glenlivet 12YO"
               },
-              "basePrice": 5200
+              "basePrice": 5200,
+              "photo": "images/bar.whisky.3.webp"
             },
             {
               "name": {
@@ -3108,7 +3290,8 @@
                 "kk": "Chivas Regal 12YO",
                 "en": "Chivas Regal 12YO"
               },
-              "basePrice": 2600
+              "basePrice": 2600,
+              "photo": "images/bar.whisky.4.webp"
             },
             {
               "name": {
@@ -3133,7 +3316,8 @@
                   "label": "0,7 {l}",
                   "basePrice": 26600
                 }
-              ]
+              ],
+              "photo": "images/bar.whisky.6.webp"
             }
           ]
         },
@@ -3160,7 +3344,8 @@
                   "label": "0,5 {l}",
                   "basePrice": 11500
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.0.webp"
             },
             {
               "name": {
@@ -3177,7 +3362,8 @@
                   "label": "0,5 {l}",
                   "basePrice": 15000
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.1.webp"
             },
             {
               "name": {
@@ -3194,7 +3380,8 @@
                   "label": "0,5 {l}",
                   "basePrice": 14000
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.2.webp"
             },
             {
               "name": {
@@ -3215,7 +3402,8 @@
                   "label": "0,7 {l}",
                   "basePrice": 8800
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.3.webp"
             },
             {
               "name": {
@@ -3232,7 +3420,8 @@
                   "label": "0,5 {l}",
                   "basePrice": 11300
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.4.webp"
             },
             {
               "name": {
@@ -3249,7 +3438,8 @@
                   "label": "1 {l}",
                   "basePrice": 22300
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.5.webp"
             },
             {
               "name": {
@@ -3266,7 +3456,8 @@
                   "label": "0,5 {l}",
                   "basePrice": 5600
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.6.webp"
             },
             {
               "name": {
@@ -3283,7 +3474,8 @@
                   "label": "0,75 {l}",
                   "basePrice": 10000
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.7.webp"
             },
             {
               "name": {
@@ -3304,7 +3496,8 @@
                   "label": "0,7 {l}",
                   "basePrice": 21800
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.8.webp"
             },
             {
               "name": {
@@ -3321,7 +3514,8 @@
                   "label": "0,5 {l}",
                   "basePrice": 8100
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.9.webp"
             },
             {
               "name": {
@@ -3355,7 +3549,8 @@
                   "label": "0,7 {l}",
                   "basePrice": 37500
                 }
-              ]
+              ],
+              "photo": "images/bar.vodka.11.webp"
             },
             {
               "name": {
@@ -3363,7 +3558,8 @@
                 "kk": "Alexander I Romanov",
                 "en": "Alexander I Romanov"
               },
-              "basePrice": 18700
+              "basePrice": 18700,
+              "photo": "images/bar.vodka.12.webp"
             },
             {
               "name": {
@@ -3398,7 +3594,8 @@
                 "kk": "Beefeater",
                 "en": "Beefeater"
               },
-              "basePrice": 1850
+              "basePrice": 1850,
+              "photo": "images/bar.gin.0.webp"
             }
           ]
         },
@@ -3416,7 +3613,8 @@
                 "kk": "Olmeca blanco",
                 "en": "Olmeca blanco"
               },
-              "basePrice": 1700
+              "basePrice": 1700,
+              "photo": "images/bar.tequila.0.webp"
             },
             {
               "name": {
@@ -3424,7 +3622,8 @@
                 "kk": "Olmeca gold",
                 "en": "Olmeca gold"
               },
-              "basePrice": 1700
+              "basePrice": 1700,
+              "photo": "images/bar.tequila.1.webp"
             }
           ]
         },
