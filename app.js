@@ -1,7 +1,7 @@
 "use strict";
 
 /* ==========================================================
-   Гол+Пас menu, app.js
+   Crossbar menu, app.js
 
    What this file does:
    1. Loads menu.json (all dishes, prices and texts).
