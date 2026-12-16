@@ -148,6 +148,18 @@ function renderDish(dish) {
     element.classList.add("dish--no-photo");
   }
 
+  // Tap (or Enter) opens the dish card with a big photo
+  element.tabIndex = 0;
+  element.setAttribute("role", "button");
+  element.setAttribute("aria-label", text(dish.name));
+  element.addEventListener("click", () => openDishCard(dish, element));
+  element.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openDishCard(dish, element);
+    }
+  });
+
   // Name, with the price range if there is one
   find(".dish__title").textContent = text(dish.name) + (dish.basePriceRange ? formatPriceRange(dish.basePriceRange) : "");
 
@@ -299,6 +311,62 @@ byId("menu-tabs").addEventListener("click", (event) => {
   state.menuId = button.dataset.menu;
   render();
   window.scrollTo({ top: 0 });
+});
+
+/* ----------------------------------------------------------
+   Dish card: big photo and full text of one dish
+   Closes with the X, a tap outside, Esc, or the phone's Back button.
+   ---------------------------------------------------------- */
+
+const dishCard = byId("dish-card");
+const CLOSE_LABEL = { ru: "Закрыть", kk: "Жабу", en: "Close" };
+
+function openDishCard(dish, element) {
+  const photo = byId("dish-card-photo");
+  if (dish.photo) {
+    // images/large/ holds a sharper copy of every photo; fall back to the small one
+    photo.onerror = () => { photo.onerror = null; photo.src = dish.photo; };
+    photo.src = dish.photo.replace(/^images\//, "images/large/");
+    photo.alt = text(dish.name);
+    photo.hidden = false;
+  } else {
+    photo.removeAttribute("src");
+    photo.hidden = true;
+  }
+
+  // Same name, price and description as in the list, just bigger
+  const info = element.querySelector(".dish__info").cloneNode(true);
+  info.querySelector(".dish__name").id = "dish-card-title";
+  byId("dish-card-body").replaceChildren(info);
+  byId("dish-card-close").setAttribute("aria-label", CLOSE_LABEL[state.language] || CLOSE_LABEL.ru);
+
+  dishCard.scrollTop = 0;
+  dishCard.showModal();
+  document.documentElement.style.overflow = "hidden";   // page behind stays still
+  history.pushState({ dishCard: true }, "");             // so Back closes the card
+}
+
+function closeDishCard() {
+  if (history.state && history.state.dishCard) history.back();   // popstate closes it
+  else dishCard.close();
+}
+
+byId("dish-card-close").addEventListener("click", closeDishCard);
+
+// A tap on the dark area around the card
+dishCard.addEventListener("click", (event) => {
+  if (event.target === dishCard) closeDishCard();
+});
+
+// Phone's Back button
+window.addEventListener("popstate", () => {
+  if (dishCard.open) dishCard.close();
+});
+
+// Runs however it was closed (X, outside, Esc, Back)
+dishCard.addEventListener("close", () => {
+  document.documentElement.style.overflow = "";
+  if (history.state && history.state.dishCard) history.back();
 });
 
 byId("language-switch").addEventListener("click", (event) => {

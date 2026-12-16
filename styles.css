@@ -394,6 +394,166 @@ img.dish__photo {
 
 
 /* ----------------------------------------------------------
+   8a. DISH CARD
+   Tap a dish to see it big. Bottom sheet on phones,
+   centered card on computers.
+   ---------------------------------------------------------- */
+
+/* Dishes are tappable */
+.dish {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.15s;
+}
+
+.dish:hover {
+  background: rgb(255 255 255 / 0.03);
+}
+
+.dish:active {
+  background: rgb(255 255 255 / 0.06);
+}
+
+.dish:focus-visible {
+  outline: 2px solid var(--color-price);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.dish-card {
+  /* phone: sheet glued to the bottom edge */
+  position: fixed;
+  inset: auto 0 0 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 88vh;
+  max-height: 88dvh;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--color-line);
+  border-bottom: 0;
+  border-radius: 20px 20px 0 0;
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 -10px 40px rgb(0 0 0 / 0.5);
+}
+
+.dish-card[open] {
+  animation: card-up 0.25s ease-out;
+}
+
+.dish-card::backdrop {
+  background: rgb(0 0 0 / 0.6);
+  animation: fade-in 0.25s ease-out;
+}
+
+@keyframes card-up {
+  from { transform: translateY(40px); opacity: 0; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dish-card[open],
+  .dish-card::backdrop {
+    animation: none;
+  }
+}
+
+.dish-card__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--color-button);
+}
+
+.dish-card__photo[hidden] {
+  display: none;
+}
+
+.dish-card__close {
+  position: sticky;
+  top: 12px;
+  float: right;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 12px 12px -52px 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(10 31 22 / 0.75);
+  color: var(--color-text);
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+
+.dish-card__close:focus-visible {
+  outline: 2px solid var(--color-price);
+  outline-offset: 2px;
+}
+
+.dish-card__body {
+  padding: 18px var(--page-padding) calc(24px + var(--safe-bottom));
+}
+
+/* No photo: leave room for the close button */
+.dish-card__photo[hidden] + .dish-card__body {
+  padding-top: 64px;
+}
+
+/* Inside the card, the text is bigger */
+.dish-card .dish__top {
+  align-items: flex-start;
+}
+
+.dish-card .dish__name {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.dish-card .dish__price {
+  font-size: 22px;
+}
+
+.dish-card .dish__description {
+  margin-top: 10px;
+  max-width: none;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.dish-card .variant {
+  padding: 4px 0;
+  font-size: 16px;
+}
+
+/* Computers and tablets: a card in the middle of the screen */
+@media (min-width: 720px) {
+  .dish-card {
+    inset: 0;
+    width: min(560px, calc(100% - 48px));
+    max-height: min(86vh, 820px);
+    margin: auto;
+    border-bottom: 1px solid var(--color-line);
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgb(0 0 0 / 0.5);
+  }
+
+  .dish-card__body {
+    padding: 22px 28px 28px;
+  }
+}
+
+
+/* ----------------------------------------------------------
    8b. BACK TO TOP BUTTON
    Sits in the bottom right corner, fades in after scrolling down.
    ---------------------------------------------------------- */

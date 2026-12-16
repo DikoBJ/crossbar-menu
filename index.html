@@ -31,6 +31,19 @@
   <!-- Sections and dishes are drawn here by app.js, using the templates below -->
   <main class="menu" id="menu"></main>
 
+  <!-- ============ DISH CARD ============ -->
+  <!-- Opens when you tap a dish: big photo, name, price, description (app.js).
+       Slides up from the bottom on phones, sits in the middle on computers. -->
+  <dialog class="dish-card" id="dish-card" aria-labelledby="dish-card-title">
+    <button type="button" class="dish-card__close" id="dish-card-close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <img class="dish-card__photo" id="dish-card-photo" alt="">
+    <div class="dish-card__body" id="dish-card-body"></div>
+  </dialog>
+
   <!-- ============ BACK TO TOP ============ -->
   <!-- Round button in the corner. Appears after you scroll down (app.js) -->
   <button type="button" class="to-top" id="to-top" aria-label="Наверх" hidden>
