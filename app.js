@@ -142,6 +142,10 @@ function renderDish(dish) {
     image.alt = text(dish.name);
     image.loading = "lazy";
     find(".dish__photo").replaceWith(image);
+  } else {
+    // No photo: drop the empty frame so the text uses the whole row
+    find(".dish__photo").remove();
+    element.classList.add("dish--no-photo");
   }
 
   // Name, with the price range if there is one
