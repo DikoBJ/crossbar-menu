@@ -261,6 +261,15 @@ h2 {
   }
 }
 
+/* Wide screens: a wider column so the menu doesn't look narrow.
+   Header, section bar and menu all follow --content-width, so they stay aligned. */
+@media (min-width: 1100px) {
+  :root {
+    --content-width: 960px;
+    --page-padding: 24px;
+  }
+}
+
 /* Dish without a photo: text only, full width */
 .dish--no-photo {
   grid-template-columns: 1fr;
