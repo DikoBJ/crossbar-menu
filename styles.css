@@ -248,6 +248,11 @@ h2 {
   border-bottom: 1px solid var(--color-line);
 }
 
+/* Dish without a photo: text only, full width */
+.dish--no-photo {
+  grid-template-columns: 1fr;
+}
+
 /* Real photo */
 img.dish__photo {
   width: var(--photo-size);
