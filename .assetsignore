@@ -1,0 +1,7 @@
+# Files that are part of the project but not the website
+wrangler.jsonc
+.assetsignore
+README.md
+.gitignore
+.nojekyll
+.git
