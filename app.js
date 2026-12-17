@@ -7,6 +7,7 @@
    1. Loads menu.json (all dishes, prices and texts).
    2. Copies the templates from index.html and fills them in.
    3. Handles clicks: language, menu tab, section buttons.
+   4. Tells Google Analytics which dishes people open (see ANALYTICS_ID).
 
    To change a dish or a price, edit menu.json, not this file.
    To change how things look, edit index.html and styles.css.
@@ -25,6 +26,38 @@ const state = {
   jumpingTo: null,      // set while the page scrolls to a tapped section
   scrollFrame: null
 };
+
+
+/* ----------------------------------------------------------
+   Google Analytics: counts visits and which dishes people open
+   Paste your Measurement ID (looks like G-XXXXXXXXXX) below.
+   It only runs on the real site (crossbar.kz), so the GitHub copy
+   and tests on this computer never count as visits.
+   ---------------------------------------------------------- */
+
+const ANALYTICS_ID = "";
+const ANALYTICS_SITES = ["crossbar.kz", "www.crossbar.kz"];
+
+const analyticsOn = ANALYTICS_ID !== "" && ANALYTICS_SITES.includes(location.hostname);
+
+if (analyticsOn) {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", ANALYTICS_ID);
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtag/js?id=" + ANALYTICS_ID;
+  document.head.append(script);
+}
+
+// Sends one event to Google Analytics (does nothing when analytics is off)
+function track(eventName, details) {
+  if (analyticsOn) window.gtag("event", eventName, details);
+}
+
+// Names are always sent in Russian, so reports don't split one dish into three languages
+const russian = (value) => (value && typeof value === "object" ? value.ru : value) || "";
 
 
 /* ----------------------------------------------------------
@@ -129,7 +162,7 @@ function renderSectionBar() {
   currentMenu().sections.forEach((section) => addButton(bar, text(section.title), "section", section.id, false));
 }
 
-function renderDish(dish) {
+function renderDish(dish, section) {
   const { ui } = state.data;
   const element = fromTemplate("tpl-dish");
   const find = (selector) => element.querySelector(selector);
@@ -152,11 +185,11 @@ function renderDish(dish) {
   element.tabIndex = 0;
   element.setAttribute("role", "button");
   element.setAttribute("aria-label", text(dish.name));
-  element.addEventListener("click", () => openDishCard(dish, element));
+  element.addEventListener("click", () => openDishCard(dish, element, section));
   element.addEventListener("keydown", (event) => {
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
-      openDishCard(dish, element);
+      openDishCard(dish, element, section);
     }
   });
 
@@ -204,7 +237,7 @@ function renderMenu() {
     const element = fromTemplate("tpl-section");
     element.id = section.id;
     element.querySelector(".menu-section__title").textContent = text(section.title);
-    section.items.forEach((dish) => element.querySelector(".menu-section__dishes").append(renderDish(dish)));
+    section.items.forEach((dish) => element.querySelector(".menu-section__dishes").append(renderDish(dish, section)));
     menu.append(element);
   });
 }
@@ -297,6 +330,8 @@ byId("section-nav").addEventListener("click", (event) => {
   const button = event.target.closest("button");
   if (!button) return;
   const id = button.dataset.section;
+  const section = currentMenu().sections.find((item) => item.id === id);
+  track("section_tap", { section_name: section ? russian(section.title) : id });
   state.jumpingTo = id;
   setActiveSection(id);
   byId(id).scrollIntoView({ behavior: "smooth" });
@@ -310,6 +345,7 @@ byId("menu-tabs").addEventListener("click", (event) => {
   if (!button) return;
   state.menuId = button.dataset.menu;
   render();
+  track("menu_switch", { menu_name: russian(currentMenu().title) });
   window.scrollTo({ top: 0 });
 });
 
@@ -321,7 +357,7 @@ byId("menu-tabs").addEventListener("click", (event) => {
 const dishCard = byId("dish-card");
 const CLOSE_LABEL = { ru: "Закрыть", kk: "Жабу", en: "Close" };
 
-function openDishCard(dish, element) {
+function openDishCard(dish, element, section) {
   const photo = byId("dish-card-photo");
   if (dish.photo) {
     // images/large/ holds a sharper copy of every photo; fall back to the small one
@@ -344,6 +380,13 @@ function openDishCard(dish, element) {
   dishCard.showModal();
   document.documentElement.style.overflow = "hidden";   // page behind stays still
   history.pushState({ dishCard: true }, "");             // so Back closes the card
+
+  track("dish_open", {
+    dish_name: russian(dish.name),
+    dish_section: section ? russian(section.title) : "",
+    menu_name: russian(currentMenu().title),
+    dish_price: dish.basePrice ? finalPrice(dish.basePrice) : undefined
+  });
 }
 
 function closeDishCard() {
@@ -373,6 +416,7 @@ byId("language-switch").addEventListener("click", (event) => {
   const button = event.target.closest("button");
   if (!button) return;
   state.language = button.dataset.language;
+  track("language_change", { language: state.language });
   try { localStorage.setItem("language", state.language); } catch (error) { /* storage can be blocked */ }
   render();
 });
