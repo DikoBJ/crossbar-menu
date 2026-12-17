@@ -1,6 +1,6 @@
 {
   "settings": {
-    "markup": 1.3,
+    "markup": 1,
     "step": 50,
     "currency": "₸",
     "defaultLanguage": "ru"
@@ -140,18 +140,29 @@
           "items": [
             {
               "name": {
-                "ru": "Деликатесная доска",
-                "kk": "Деликатес тақтасы",
-                "en": "Game carpaccio board"
+                "ru": "Ассорти «Казахстан»",
+                "kk": "«Қазақстан» ассортиі",
+                "en": "“Kazakhstan” platter"
               },
               "description": {
-                "ru": "Карпаччо из медведя, карпаччо из лося, карпаччо из оленя, карпаччо из глухаря, карпаччо из утки, пармезан.",
-                "kk": "Аю, бұлан, бұғы, саңырау құр және үйрек карпаччосы, пармезан.",
-                "en": "Carpaccio of bear, moose, deer, capercaillie and duck, parmesan."
+                "ru": "Казы, жая, помидоры черри, зеленый лук",
+                "kk": "Қазы, жая, шие қызанақ, жасыл пияз",
+                "en": "Kazy, zhaya, cherry tomatoes, green onion"
               },
-              "basePrice": 9700,
-              "tag": "new",
-              "photo": "images/main.cold.0.webp"
+              "basePrice": 6500
+            },
+            {
+              "name": {
+                "ru": "Рыбное ассорти",
+                "kk": "Балық ассортиі",
+                "en": "Fish platter"
+              },
+              "description": {
+                "ru": "Семга х/к, эсколар х/к, скумбрия х/к, оливки, маслины, лимон",
+                "kk": "Суық ысталған албырт, эсколар, скумбрия, жасыл және қара зәйтүн, лимон",
+                "en": "Cold-smoked salmon, escolar and mackerel, green and black olives, lemon"
+              },
+              "basePrice": 8500
             },
             {
               "name": {
@@ -329,19 +340,6 @@
             },
             {
               "name": {
-                "ru": "Язык на гриле с жареным сыром халуми",
-                "kk": "Қуырылған халуми ірімшігі бар грильдегі тіл",
-                "en": "Grilled tongue with fried halloumi"
-              },
-              "description": {
-                "ru": "Говяжий язык, халуми, томаты, лист салата",
-                "kk": "Сиыр тілі, халуми, қызанақ, салат жапырағы",
-                "en": "Beef tongue, halloumi, tomatoes, lettuce"
-              },
-              "basePrice": 5000
-            },
-            {
-              "name": {
                 "ru": "Брускетты с рваным мясом и перцами",
                 "kk": "Жыртылған ет пен бұрышты брускетталар",
                 "en": "Bruschetta with pulled meat and peppers"
@@ -399,20 +397,6 @@
               },
               "basePrice": 1600,
               "photo": "images/main.beer.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Пивная тарелка «Гол»",
-                "kk": "«Гол» сыра табағы",
-                "en": "“Gol” beer platter"
-              },
-              "description": {
-                "ru": "Куриные шарики, рулет с брынзой, мойва",
-                "kk": "Тауық шарлары, брынзалы рулет, мойва",
-                "en": "Chicken balls, brynza roll, capelin"
-              },
-              "basePrice": 2500,
-              "photo": "images/main.beer.3.webp"
             },
             {
               "name": {
@@ -490,14 +474,6 @@
                 "en": "Bream strips (30 g), catfish slices (30 g), bream roe (30 g), carp slices (30 g)."
               },
               "basePrice": 3800
-            },
-            {
-              "name": {
-                "ru": "Тушка леща с лаймом",
-                "kk": "Лайм қосылған тұтас табан балық",
-                "en": "Whole bream with lime"
-              },
-              "basePrice": 1500
             }
           ]
         },
@@ -689,7 +665,6 @@
                 "en": "Polish borscht"
               },
               "basePrice": 2800,
-              "note": "until15",
               "photo": "images/main.soups.0.webp"
             },
             {
@@ -708,7 +683,6 @@
                 "en": "Meat solyanka"
               },
               "basePrice": 2350,
-              "note": "until15",
               "photo": "images/main.soups.2.webp"
             },
             {
@@ -732,7 +706,6 @@
                 "en": "Pumpkin, grated ginger, garlic."
               },
               "basePrice": 1300,
-              "note": "until15",
               "photo": "images/main.soups.4.webp"
             },
             {
@@ -751,7 +724,6 @@
                 "en": "Cream of lentil soup"
               },
               "basePrice": 1400,
-              "note": "until15",
               "photo": "images/main.soups.6.webp"
             },
             {
@@ -1076,15 +1048,6 @@
             },
             {
               "name": {
-                "ru": "Рибай ягненка",
-                "kk": "Қозы рибайы",
-                "en": "Lamb ribeye"
-              },
-              "basePrice": 8100,
-              "photo": "images/main.meat.3.webp"
-            },
-            {
-              "name": {
                 "ru": "Говяжьи ребра BBQ",
                 "kk": "BBQ сиыр қабырғасы",
                 "en": "BBQ beef ribs"
@@ -1152,34 +1115,11 @@
             },
             {
               "name": {
-                "ru": "Бараньи ребрышки под соусом терияки",
-                "kk": "Терияки тұздығындағы қой қабырғасы",
-                "en": "Lamb ribs in teriyaki sauce"
+                "ru": "Томленая говядина в вишневой глазури",
+                "kk": "Шие глазурьіндегі баяу пісірілген сиыр еті",
+                "en": "Slow-braised beef in cherry glaze"
               },
-              "description": {
-                "ru": "Бараньи ребрышки, болгарский перец, кунжутные семечки, соус терияки",
-                "kk": "Қой қабырғалары, болгар бұрышы, күнжіт тұқымы, терияки тұздығы",
-                "en": "Lamb ribs, bell pepper, sesame seeds, teriyaki sauce"
-              },
-              "basePrice": 9000,
-              "photo": "images/main.meat.9.webp"
-            },
-            {
-              "name": {
-                "ru": "Говяжья котлета с булгуром",
-                "kk": "Булгур қосылған сиыр котлеті",
-                "en": "Beef patty with bulgur"
-              },
-              "basePrice": 3000,
-              "photo": "images/main.meat.10.webp"
-            },
-            {
-              "name": {
-                "ru": "Фермерские ребра с запеченным перцем",
-                "kk": "Пісірілген бұрышы бар фермерлік қабырға",
-                "en": "Farmer’s ribs with roasted pepper"
-              },
-              "basePrice": 10000
+              "basePrice": 8500
             }
           ]
         },
@@ -1191,21 +1131,6 @@
             "en": "Poultry"
           },
           "items": [
-            {
-              "name": {
-                "ru": "Куриная котлета по-киевски",
-                "kk": "Киевше тауық котлеті",
-                "en": "Chicken Kyiv"
-              },
-              "description": {
-                "ru": "Котлета по-киевски с картофельным пюре.",
-                "kk": "Картоп езбесі қосылған киевше котлет.",
-                "en": "Chicken Kyiv with mashed potatoes."
-              },
-              "basePrice": 2400,
-              "note": "until15",
-              "photo": "images/main.poultry.0.webp"
-            },
             {
               "name": {
                 "ru": "Куриное филе в золотистой корочке",
@@ -1302,15 +1227,6 @@
             },
             {
               "name": {
-                "ru": "Рыбная котлета с пюре из брокколи",
-                "kk": "Брокколи езбесі қосылған балық котлеті",
-                "en": "Fish cake with broccoli purée"
-              },
-              "basePrice": 3000,
-              "photo": "images/main.fish.4.webp"
-            },
-            {
-              "name": {
                 "ru": "Сибас с запеченными овощами",
                 "kk": "Пісірілген көкөністері бар сибас",
                 "en": "Sea bass with roasted vegetables"
@@ -1333,15 +1249,6 @@
             "en": "Burgers"
           },
           "items": [
-            {
-              "name": {
-                "ru": "Бургер «Черная шайба» с мраморной говядиной",
-                "kk": "Мәрмәр сиыр етінен «қара шайба» бургері",
-                "en": "“Black puck” burger with marbled beef"
-              },
-              "basePrice": 3800,
-              "photo": "images/main.burgers.0.webp"
-            },
             {
               "name": {
                 "ru": "Бургер с мраморной говядиной",
@@ -1492,90 +1399,6 @@
               },
               "basePrice": 6500,
               "photo": "images/main.sausages.3.webp"
-            }
-          ]
-        },
-        {
-          "id": "pasta",
-          "title": {
-            "ru": "Паста",
-            "kk": "Паста",
-            "en": "Pasta"
-          },
-          "items": [
-            {
-              "name": {
-                "ru": "Паста карбонара",
-                "kk": "Карбонара пастасы",
-                "en": "Pasta carbonara"
-              },
-              "basePrice": 4200,
-              "photo": "images/main.pasta.0.webp"
-            },
-            {
-              "name": {
-                "ru": "Паста Альфредо",
-                "kk": "Альфредо пастасы",
-                "en": "Pasta Alfredo"
-              },
-              "description": {
-                "ru": "Куриное филе и сыр пармезан под сливочным соусом",
-                "kk": "Тауық филесі және пармезан ірімшігі кілегейлі тұздықта",
-                "en": "Chicken fillet and parmesan in cream sauce"
-              },
-              "basePrice": 3500,
-              "photo": "images/main.pasta.1.webp"
-            },
-            {
-              "name": {
-                "ru": "Паста с семгой и соусом песто",
-                "kk": "Сёмга және песто тұздығы бар паста",
-                "en": "Pasta with salmon and pesto sauce"
-              },
-              "basePrice": 4800,
-              "photo": "images/main.pasta.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Паста с морепродуктами",
-                "kk": "Теңіз өнімдері бар паста",
-                "en": "Seafood pasta"
-              },
-              "description": {
-                "ru": "Кальмар, креветки, осьминог",
-                "kk": "Кальмар, асшаян, сегізаяқ",
-                "en": "Squid, shrimp, octopus"
-              },
-              "basePrice": 5500,
-              "photo": "images/main.pasta.3.webp"
-            },
-            {
-              "name": {
-                "ru": "Паста с мясом и грибами",
-                "kk": "Ет пен саңырауқұлағы бар паста",
-                "en": "Pasta with meat and mushrooms"
-              },
-              "description": {
-                "ru": "Паста с мраморным мясом (Kazbeef), грибами шампиньонами, сливками и сыром пармезан.",
-                "kk": "Мәрмәр етімен (Kazbeef), шампиньондармен, кілегеймен және пармезан ірімшігімен паста.",
-                "en": "Pasta with marbled beef (Kazbeef), mushrooms, cream and parmesan."
-              },
-              "basePrice": 3700,
-              "photo": "images/main.pasta.4.webp"
-            },
-            {
-              "name": {
-                "ru": "Паста с тигровыми креветками",
-                "kk": "Жолбарыс асшаяндары бар паста",
-                "en": "Tiger prawn pasta"
-              },
-              "description": {
-                "ru": "Тигровые креветки, томаты, пармезан, масло оливковое",
-                "kk": "Жолбарыс асшаяндары, қызанақ, пармезан, зәйтүн майы",
-                "en": "Tiger prawns, tomatoes, parmesan, olive oil"
-              },
-              "basePrice": 3600,
-              "photo": "images/main.pasta.5.webp"
             }
           ]
         },
@@ -1988,15 +1811,6 @@
               },
               "basePrice": 1200,
               "photo": "images/main.desserts.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Яблочный штрудель с мороженым",
-                "kk": "Балмұздақты алма штруделі",
-                "en": "Apple strudel with ice cream"
-              },
-              "basePrice": 1300,
-              "photo": "images/main.desserts.3.webp"
             },
             {
               "name": {
