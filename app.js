@@ -35,7 +35,7 @@ const state = {
    and tests on this computer never count as visits.
    ---------------------------------------------------------- */
 
-const ANALYTICS_ID = "G-Q0JXGR3TNP";
+const ANALYTICS_ID = "";
 const ANALYTICS_SITES = ["crossbar.kz", "www.crossbar.kz"];
 
 const analyticsOn = ANALYTICS_ID !== "" && ANALYTICS_SITES.includes(location.hostname);
