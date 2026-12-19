@@ -908,6 +908,15 @@
               ],
               "note": "per100",
               "photo": "images/main.kazbeef.4.webp"
+            },
+            {
+              "name": {
+                "ru": "Тибон. Kazbeef",
+                "kk": "Тибон. Kazbeef",
+                "en": "T-bone. Kazbeef"
+              },
+              "basePrice": 2500,
+              "note": "per100"
             }
           ]
         },
@@ -1665,6 +1674,14 @@
             },
             {
               "name": {
+                "ru": "Хлебная корзина ассорти",
+                "kk": "Ассорти нан себеті",
+                "en": "Assorted bread basket"
+              },
+              "basePrice": 800
+            },
+            {
+              "name": {
                 "ru": "Чесночный багет",
                 "kk": "Сарымсақты багет",
                 "en": "Garlic baguette"
@@ -1805,9 +1822,9 @@
             },
             {
               "name": {
-                "ru": "Замороженный чизкейк",
-                "kk": "Мұздатылған чизкейк",
-                "en": "Frozen cheesecake"
+                "ru": "Чизкейк",
+                "kk": "Чизкейк",
+                "en": "Cheesecake"
               },
               "basePrice": 1200,
               "photo": "images/main.desserts.2.webp"
