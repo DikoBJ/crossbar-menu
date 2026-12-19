@@ -219,7 +219,7 @@ function renderDish(dish, section) {
 
   // Description, with the note in front ("price per 100 g")
   const note = dish.note ? text(ui.notes[dish.note]) : "";
-  // Size under the name ("1 шт", "1 порц."), only for one-price items
+  // Size under the name ("шт.", "порц."), only for one-price items
   const unit = dish.unit && !dish.variants ? text(ui.units[dish.unit]) : "";
   const description = [unit, [note, text(dish.description)].filter(Boolean).join(" ")].filter(Boolean).join(" · ");
   if (description) {
