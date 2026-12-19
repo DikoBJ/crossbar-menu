@@ -115,15 +115,6 @@ function formatPriceRange([from, to]) {
 //   "glass"           a name from ui.labels
 //   "0,5 {l}"         a text where {l} and {g} become the unit in the current language
 //   { "ru": "..." }   a text in every language
-// Adds "/ шт" or "/ порц." after a price, when the item has a "unit"
-function addUnit(priceElement, unit) {
-  if (!unit) return;
-  const span = document.createElement("span");
-  span.className = "price-unit";
-  span.textContent = " / " + text(state.data.ui.units[unit]);
-  priceElement.append(span);
-}
-
 function variantLabel(label) {
   const { labels, units } = state.data.ui;
   const base = typeof label === "string" && labels[label] ? text(labels[label]) : text(label);
@@ -218,19 +209,19 @@ function renderDish(dish, section) {
     dish.variants.forEach((variant) => {
       const row = fromTemplate("tpl-variant");
       row.querySelector(".variant__price").textContent = formatPrice(variant.basePrice);
-      addUnit(row.querySelector(".variant__price"), variant.unit || dish.unit);
       row.querySelector(".variant__label").textContent = variantLabel(variant.label);
       find(".dish__variants").append(row);
     });
   } else {
     find(".dish__variants").remove();
     find(".dish__price").textContent = formatPrice(dish.basePrice);
-    addUnit(find(".dish__price"), dish.unit);
   }
 
   // Description, with the note in front ("price per 100 g")
   const note = dish.note ? text(ui.notes[dish.note]) : "";
-  const description = [note, text(dish.description)].filter(Boolean).join(" ");
+  // Size under the name ("1 шт", "1 порц."), only for one-price items
+  const unit = dish.unit && !dish.variants ? text(ui.units[dish.unit]) : "";
+  const description = [unit, [note, text(dish.description)].filter(Boolean).join(" ")].filter(Boolean).join(" · ");
   if (description) {
     find(".dish__description").textContent = description;
   } else {

@@ -83,14 +83,14 @@
         "en": "g"
       },
       "pcs": {
-        "ru": "шт",
-        "kk": "дана",
-        "en": "pc"
+        "ru": "1 шт",
+        "kk": "1 дана",
+        "en": "1 pc"
       },
       "portion": {
-        "ru": "порц.",
-        "kk": "порц.",
-        "en": "serving"
+        "ru": "1 порц.",
+        "kk": "1 порц.",
+        "en": "1 serving"
       }
     }
   },
@@ -2476,8 +2476,7 @@
               "variants": [
                 {
                   "label": "0,25 {l}",
-                  "basePrice": 1300,
-                  "unit": "pcs"
+                  "basePrice": 1300
                 },
                 {
                   "label": "0,45 {l}",
