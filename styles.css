@@ -606,3 +606,11 @@ img.dish__photo {
   border-radius: 10px;
   color: var(--color-text-muted);
 }
+
+/* "/ шт", "/ порц." after a price */
+.price-unit {
+  font-weight: 500;
+  font-size: .8em;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}

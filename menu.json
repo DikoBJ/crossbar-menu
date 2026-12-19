@@ -1,7 +1,7 @@
 {
   "settings": {
     "markup": 1,
-    "step": 50,
+    "step": 1,
     "currency": "₸",
     "defaultLanguage": "ru"
   },
@@ -81,6 +81,16 @@
         "ru": "г",
         "kk": "г",
         "en": "g"
+      },
+      "pcs": {
+        "ru": "шт",
+        "kk": "дана",
+        "en": "pc"
+      },
+      "portion": {
+        "ru": "порц.",
+        "kk": "порц.",
+        "en": "serving"
       }
     }
   },
@@ -1892,7 +1902,8 @@
                 "kk": "Эспрессо",
                 "en": "Espresso"
               },
-              "basePrice": 800
+              "basePrice": 800,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1900,7 +1911,8 @@
                 "kk": "Эспрессо доппио",
                 "en": "Double espresso"
               },
-              "basePrice": 900
+              "basePrice": 900,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1908,7 +1920,8 @@
                 "kk": "Американо",
                 "en": "Americano"
               },
-              "basePrice": 800
+              "basePrice": 800,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1916,7 +1929,8 @@
                 "kk": "Капучино",
                 "en": "Cappuccino"
               },
-              "basePrice": 900
+              "basePrice": 900,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1924,7 +1938,8 @@
                 "kk": "Үлкен капучино",
                 "en": "Large cappuccino"
               },
-              "basePrice": 1050
+              "basePrice": 1050,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1932,7 +1947,8 @@
                 "kk": "Латте",
                 "en": "Latte"
               },
-              "basePrice": 1050
+              "basePrice": 1050,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1940,7 +1956,8 @@
                 "kk": "Флэт уайт",
                 "en": "Flat white"
               },
-              "basePrice": 1050
+              "basePrice": 1050,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1948,7 +1965,8 @@
                 "kk": "Мокко",
                 "en": "Mocha"
               },
-              "basePrice": 1650
+              "basePrice": 1650,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1956,7 +1974,8 @@
                 "kk": "Раф (түрлі дәмде)",
                 "en": "Raf coffee, assorted"
               },
-              "basePrice": 1650
+              "basePrice": 1650,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1964,7 +1983,8 @@
                 "kk": "Эспрессо тоник",
                 "en": "Espresso tonic"
               },
-              "basePrice": 1650
+              "basePrice": 1650,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1972,7 +1992,8 @@
                 "kk": "Ыстық шоколад",
                 "en": "Hot chocolate"
               },
-              "basePrice": 1640
+              "basePrice": 1640,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1980,7 +2001,8 @@
                 "kk": "Baileys қосылған кофе",
                 "en": "Coffee with Baileys"
               },
-              "basePrice": 2150
+              "basePrice": 2150,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1988,7 +2010,8 @@
                 "kk": "Ирланд кофесі",
                 "en": "Irish coffee"
               },
-              "basePrice": 2150
+              "basePrice": 2150,
+              "unit": "portion"
             },
             {
               "name": {
@@ -1997,7 +2020,8 @@
                 "en": "Milkshakes, assorted"
               },
               "basePrice": 2200,
-              "photo": "images/bar.soft-drinks.11.webp"
+              "photo": "images/bar.soft-drinks.11.webp",
+              "unit": "portion"
             }
           ]
         },
@@ -2020,7 +2044,8 @@
                 "kk": "1 л",
                 "en": "1 l"
               },
-              "basePrice": 1050
+              "basePrice": 1050,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2033,7 +2058,8 @@
                 "kk": "1 л",
                 "en": "1 l"
               },
-              "basePrice": 1050
+              "basePrice": 1050,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2042,7 +2068,8 @@
                 "en": "Ginger tea"
               },
               "basePrice": 2200,
-              "photo": "images/bar.coffee-tea.10.webp"
+              "photo": "images/bar.coffee-tea.10.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2051,7 +2078,8 @@
                 "en": "Sea buckthorn tea"
               },
               "basePrice": 2200,
-              "photo": "images/bar.coffee-tea.11.webp"
+              "photo": "images/bar.coffee-tea.11.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2065,7 +2093,8 @@
                 "en": "Choose classic or with hibiscus."
               },
               "basePrice": 2200,
-              "photo": "images/bar.coffee-tea.12.webp"
+              "photo": "images/bar.coffee-tea.12.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2074,7 +2103,8 @@
                 "en": "Tashkent tea"
               },
               "basePrice": 2200,
-              "photo": "images/bar.coffee-tea.13.webp"
+              "photo": "images/bar.coffee-tea.13.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2083,7 +2113,8 @@
                 "en": "Berry tea"
               },
               "basePrice": 2200,
-              "photo": "images/bar.coffee-tea.14.webp"
+              "photo": "images/bar.coffee-tea.14.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2091,7 +2122,8 @@
                 "kk": "«Жабайы шие» шайы",
                 "en": "Wild cherry tea"
               },
-              "basePrice": 2200
+              "basePrice": 2200,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2099,7 +2131,8 @@
                 "kk": "Жебір шөп қосылған шай",
                 "en": "Thyme tea"
               },
-              "basePrice": 2200
+              "basePrice": 2200,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2107,7 +2140,8 @@
                 "kk": "Шайға лимон",
                 "en": "Lemon for tea"
               },
-              "basePrice": 300
+              "basePrice": 300,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2115,7 +2149,8 @@
                 "kk": "Шайға бал",
                 "en": "Honey for tea"
               },
-              "basePrice": 300
+              "basePrice": 300,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2123,7 +2158,8 @@
                 "kk": "Шайға сүт",
                 "en": "Milk for tea"
               },
-              "basePrice": 300
+              "basePrice": 300,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2131,7 +2167,8 @@
                 "kk": "Шайға кілегей",
                 "en": "Cream for tea"
               },
-              "basePrice": 300
+              "basePrice": 300,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2139,7 +2176,8 @@
                 "kk": "Шайға жалбыз",
                 "en": "Mint for tea"
               },
-              "basePrice": 300
+              "basePrice": 300,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2147,7 +2185,8 @@
                 "kk": "Сироптар (түрлі дәмде)",
                 "en": "Syrups, assorted"
               },
-              "basePrice": 300
+              "basePrice": 300,
+              "unit": "portion"
             }
           ]
         },
@@ -2174,7 +2213,8 @@
                   "label": "carafe",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "unit": "portion"
             },
             {
               "name": {
@@ -2197,7 +2237,8 @@
                   "basePrice": 2800
                 }
               ],
-              "photo": "images/bar.soft-drinks.6.webp"
+              "photo": "images/bar.soft-drinks.6.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2214,7 +2255,8 @@
                   "label": "carafe",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "unit": "portion"
             },
             {
               "name": {
@@ -2231,7 +2273,8 @@
                   "label": "carafe",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "unit": "portion"
             },
             {
               "name": {
@@ -2248,7 +2291,8 @@
                   "label": "carafe",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "unit": "portion"
             },
             {
               "name": {
@@ -2265,7 +2309,8 @@
                   "label": "carafe",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "unit": "portion"
             },
             {
               "name": {
@@ -2282,7 +2327,8 @@
                   "label": "carafe",
                   "basePrice": 2800
                 }
-              ]
+              ],
+              "unit": "portion"
             },
             {
               "name": {
@@ -2290,7 +2336,8 @@
                 "kk": "Манго шейк",
                 "en": "Mango shake"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2298,7 +2345,8 @@
                 "kk": "Жидек смузиі",
                 "en": "Berry smoothie"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2306,7 +2354,8 @@
                 "kk": "Айс-ти 0,5 л (түрлі дәмде)",
                 "en": "Iced tea 0.5 l, assorted"
               },
-              "basePrice": 1490
+              "basePrice": 1490,
+              "unit": "portion"
             }
           ]
         },
@@ -2339,7 +2388,8 @@
                   "basePrice": 1100
                 }
               ],
-              "photo": "images/bar.soft-drinks.0.webp"
+              "photo": "images/bar.soft-drinks.0.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2353,7 +2403,8 @@
                 "en": "0.5 l"
               },
               "basePrice": 1100,
-              "photo": "images/bar.soft-drinks.1.webp"
+              "photo": "images/bar.soft-drinks.1.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2362,7 +2413,8 @@
                 "en": "Coca-Cola 0.25 l"
               },
               "basePrice": 1200,
-              "photo": "images/bar.soft-drinks.9.webp"
+              "photo": "images/bar.soft-drinks.9.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2371,7 +2423,8 @@
                 "en": "Schweppes Tonic"
               },
               "basePrice": 1200,
-              "photo": "images/bar.soft-drinks.10.webp"
+              "photo": "images/bar.soft-drinks.10.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2379,7 +2432,8 @@
                 "kk": "«Тархун» лимонады",
                 "en": "Tarragon lemonade"
               },
-              "basePrice": 1490
+              "basePrice": 1490,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2392,7 +2446,8 @@
                 "kk": "Минералды су",
                 "en": "Mineral water"
               },
-              "basePrice": 1990
+              "basePrice": 1990,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2400,7 +2455,8 @@
                 "kk": "Red Bull",
                 "en": "Red Bull"
               },
-              "basePrice": 1590
+              "basePrice": 1590,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2408,7 +2464,8 @@
                 "kk": "Қантсыз Red Bull",
                 "en": "Red Bull Sugarfree"
               },
-              "basePrice": 1590
+              "basePrice": 1590,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2419,7 +2476,8 @@
               "variants": [
                 {
                   "label": "0,25 {l}",
-                  "basePrice": 1300
+                  "basePrice": 1300,
+                  "unit": "pcs"
                 },
                 {
                   "label": "0,45 {l}",
@@ -2433,7 +2491,8 @@
                   "label": "1 {l}",
                   "basePrice": 2900
                 }
-              ]
+              ],
+              "unit": "portion"
             }
           ]
         },
@@ -2452,7 +2511,8 @@
                 "en": "Mojito"
               },
               "basePrice": 3500,
-              "photo": "images/bar.cocktails.12.webp"
+              "photo": "images/bar.cocktails.12.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2461,7 +2521,8 @@
                 "en": "Gin & tonic"
               },
               "basePrice": 3500,
-              "photo": "images/bar.cocktails.14.webp"
+              "photo": "images/bar.cocktails.14.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2470,7 +2531,8 @@
                 "en": "Cosmopolitan"
               },
               "basePrice": 3500,
-              "photo": "images/bar.cocktails.6.webp"
+              "photo": "images/bar.cocktails.6.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2479,7 +2541,8 @@
                 "en": "Bloody Mary"
               },
               "basePrice": 3500,
-              "photo": "images/bar.cocktails.16.webp"
+              "photo": "images/bar.cocktails.16.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2488,7 +2551,8 @@
                 "en": "Long Island iced tea"
               },
               "basePrice": 3500,
-              "photo": "images/bar.cocktails.8.webp"
+              "photo": "images/bar.cocktails.8.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2496,7 +2560,8 @@
                 "kk": "Маргарита",
                 "en": "Margarita"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2504,7 +2569,8 @@
                 "kk": "Май-тай",
                 "en": "Mai tai"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2512,7 +2578,8 @@
                 "kk": "Негрони",
                 "en": "Negroni"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2520,7 +2587,8 @@
                 "kk": "Жағажайдағы секс",
                 "en": "Sex on the beach"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2528,7 +2596,8 @@
                 "kk": "Текила санрайз",
                 "en": "Tequila sunrise"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2536,7 +2605,8 @@
                 "kk": "Виски сауэр",
                 "en": "Whisky sour"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2544,7 +2614,8 @@
                 "kk": "Қара орыс",
                 "en": "Black Russian"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2552,7 +2623,8 @@
                 "kk": "Текила бланко",
                 "en": "Tequila blanco"
               },
-              "basePrice": 3500
+              "basePrice": 3500,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2561,7 +2633,8 @@
                 "en": "B-52 (shot)"
               },
               "basePrice": 2400,
-              "photo": "images/bar.cocktails.11.webp"
+              "photo": "images/bar.cocktails.11.webp",
+              "unit": "portion"
             }
           ]
         },
@@ -2584,7 +2657,8 @@
                 "kk": "Ақ шарап",
                 "en": "White wine"
               },
-              "basePrice": 10200
+              "basePrice": 10200,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2597,7 +2671,8 @@
                 "kk": "Ақ шарап",
                 "en": "White wine"
               },
-              "basePrice": 12060
+              "basePrice": 12060,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2610,7 +2685,8 @@
                 "kk": "Ақ шарап",
                 "en": "White wine"
               },
-              "basePrice": 11590
+              "basePrice": 11590,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2623,7 +2699,8 @@
                 "kk": "Ақ шарап",
                 "en": "White wine"
               },
-              "basePrice": 21000
+              "basePrice": 21000,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2636,7 +2713,8 @@
                 "kk": "Ақ шарап",
                 "en": "White wine"
               },
-              "basePrice": 22260
+              "basePrice": 22260,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2649,7 +2727,8 @@
                 "kk": "Қызыл шарап",
                 "en": "Red wine"
               },
-              "basePrice": 10710
+              "basePrice": 10710,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2662,7 +2741,8 @@
                 "kk": "Қызыл шарап",
                 "en": "Red wine"
               },
-              "basePrice": 16990
+              "basePrice": 16990,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2675,7 +2755,8 @@
                 "kk": "Қызыл шарап",
                 "en": "Red wine"
               },
-              "basePrice": 18200
+              "basePrice": 18200,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2688,7 +2769,8 @@
                 "kk": "Қызыл шарап",
                 "en": "Red wine"
               },
-              "basePrice": 31900
+              "basePrice": 31900,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2701,7 +2783,8 @@
                 "kk": "Қызғылт шарап",
                 "en": "Rosé wine"
               },
-              "basePrice": 13990
+              "basePrice": 13990,
+              "unit": "pcs"
             }
           ]
         },
@@ -2719,7 +2802,8 @@
                 "kk": "Serena Asti",
                 "en": "Serena Asti"
               },
-              "basePrice": 13870
+              "basePrice": 13870,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2727,7 +2811,8 @@
                 "kk": "Crémant de Loire Brut",
                 "en": "Crémant de Loire Brut"
               },
-              "basePrice": 21560
+              "basePrice": 21560,
+              "unit": "pcs"
             }
           ]
         },
@@ -2745,7 +2830,8 @@
                 "kk": "Heineken (құйма сыра)",
                 "en": "Heineken (draft)"
               },
-              "basePrice": 1210
+              "basePrice": 1210,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2753,7 +2839,8 @@
                 "kk": "Budvar (құйма сыра)",
                 "en": "Budvar (draft)"
               },
-              "basePrice": 1490
+              "basePrice": 1490,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2761,7 +2848,8 @@
                 "kk": "Erdinger (құйма сыра)",
                 "en": "Erdinger (draft)"
               },
-              "basePrice": 1490
+              "basePrice": 1490,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2769,7 +2857,8 @@
                 "kk": "Paulaner (құйма сыра)",
                 "en": "Paulaner (draft)"
               },
-              "basePrice": 4100
+              "basePrice": 4100,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2777,7 +2866,8 @@
                 "kk": "Guinness (құйма сыра)",
                 "en": "Guinness (draft)"
               },
-              "basePrice": 4520
+              "basePrice": 4520,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2785,7 +2875,8 @@
                 "kk": "London Pride",
                 "en": "London Pride"
               },
-              "basePrice": 2490
+              "basePrice": 2490,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2793,7 +2884,8 @@
                 "kk": "Asahi Super Dry",
                 "en": "Asahi Super Dry"
               },
-              "basePrice": 2540
+              "basePrice": 2540,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2801,7 +2893,8 @@
                 "kk": "Blue Moon",
                 "en": "Blue Moon"
               },
-              "basePrice": 2540
+              "basePrice": 2540,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2809,7 +2902,8 @@
                 "kk": "Staropramen Premium",
                 "en": "Staropramen Premium"
               },
-              "basePrice": 2800
+              "basePrice": 2800,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2817,7 +2911,8 @@
                 "kk": "Paulaner Lager",
                 "en": "Paulaner Lager"
               },
-              "basePrice": 2980
+              "basePrice": 2980,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2825,7 +2920,8 @@
                 "kk": "Belhaven Black",
                 "en": "Belhaven Black"
               },
-              "basePrice": 3790
+              "basePrice": 3790,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2833,7 +2929,8 @@
                 "kk": "Paulaner алкогольсіз",
                 "en": "Paulaner non-alcoholic"
               },
-              "basePrice": 3920
+              "basePrice": 3920,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2841,7 +2938,8 @@
                 "kk": "Алкогольсіз сидр",
                 "en": "Non-alcoholic cider"
               },
-              "basePrice": 1990
+              "basePrice": 1990,
+              "unit": "portion"
             }
           ]
         },
@@ -2860,7 +2958,8 @@
                 "en": "Jägermeister"
               },
               "basePrice": 2290,
-              "photo": "images/bar.liqueurs.5.webp"
+              "photo": "images/bar.liqueurs.5.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2868,7 +2967,8 @@
                 "kk": "Malibu",
                 "en": "Malibu"
               },
-              "basePrice": 2680
+              "basePrice": 2680,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2876,7 +2976,8 @@
                 "kk": "Kahlúa",
                 "en": "Kahlúa"
               },
-              "basePrice": 3070
+              "basePrice": 3070,
+              "unit": "portion"
             }
           ]
         },
@@ -2895,7 +2996,8 @@
                 "en": "Ararat 5 YO"
               },
               "basePrice": 2500,
-              "photo": "images/bar.cognac.0.webp"
+              "photo": "images/bar.cognac.0.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2904,7 +3006,8 @@
                 "en": "Martell VSOP"
               },
               "basePrice": 6860,
-              "photo": "images/bar.cognac.1.webp"
+              "photo": "images/bar.cognac.1.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2912,7 +3015,8 @@
                 "kk": "Martell XO",
                 "en": "Martell XO"
               },
-              "basePrice": 19120
+              "basePrice": 19120,
+              "unit": "portion"
             }
           ]
         },
@@ -2930,7 +3034,8 @@
                 "kk": "Havana Club 3 YO",
                 "en": "Havana Club 3 YO"
               },
-              "basePrice": 1590
+              "basePrice": 1590,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2938,7 +3043,8 @@
                 "kk": "Havana Club 7 YO",
                 "en": "Havana Club 7 YO"
               },
-              "basePrice": 2890
+              "basePrice": 2890,
+              "unit": "portion"
             }
           ]
         },
@@ -2956,7 +3062,8 @@
                 "kk": "Grant’s Triple Wood",
                 "en": "Grant’s Triple Wood"
               },
-              "basePrice": 2400
+              "basePrice": 2400,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2964,7 +3071,8 @@
                 "kk": "Tullamore D.E.W.",
                 "en": "Tullamore D.E.W."
               },
-              "basePrice": 2400
+              "basePrice": 2400,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2973,7 +3081,8 @@
                 "en": "Four Roses"
               },
               "basePrice": 2430,
-              "photo": "images/bar.whisky.6.webp"
+              "photo": "images/bar.whisky.6.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -2981,7 +3090,8 @@
                 "kk": "The Famous Grouse",
                 "en": "The Famous Grouse"
               },
-              "basePrice": 2640
+              "basePrice": 2640,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2989,7 +3099,8 @@
                 "kk": "Ballantine’s, 50 мл",
                 "en": "Ballantine’s, 50 ml"
               },
-              "basePrice": 2750
+              "basePrice": 2750,
+              "unit": "portion"
             },
             {
               "name": {
@@ -2998,7 +3109,8 @@
                 "en": "Jameson, 50 ml"
               },
               "basePrice": 2975,
-              "photo": "images/bar.whisky.0.webp"
+              "photo": "images/bar.whisky.0.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3006,7 +3118,8 @@
                 "kk": "Jameson Triple Triple",
                 "en": "Jameson Triple Triple"
               },
-              "basePrice": 3300
+              "basePrice": 3300,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3015,7 +3128,8 @@
                 "en": "Jack Daniel’s Old No. 7"
               },
               "basePrice": 3320,
-              "photo": "images/bar.whisky.1.webp"
+              "photo": "images/bar.whisky.1.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3023,7 +3137,8 @@
                 "kk": "Jameson Black Barrel",
                 "en": "Jameson Black Barrel"
               },
-              "basePrice": 3800
+              "basePrice": 3800,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3031,7 +3146,8 @@
                 "kk": "Deacon Scotch",
                 "en": "Deacon Scotch"
               },
-              "basePrice": 3955
+              "basePrice": 3955,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3039,7 +3155,8 @@
                 "kk": "Monkey Shoulder",
                 "en": "Monkey Shoulder"
               },
-              "basePrice": 4425
+              "basePrice": 4425,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3047,7 +3164,8 @@
                 "kk": "Gentleman Jack",
                 "en": "Gentleman Jack"
               },
-              "basePrice": 5020
+              "basePrice": 5020,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3056,7 +3174,8 @@
                 "en": "Chivas Regal 12 YO"
               },
               "basePrice": 5200,
-              "photo": "images/bar.whisky.4.webp"
+              "photo": "images/bar.whisky.4.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3064,7 +3183,8 @@
                 "kk": "Aberlour 12 YO",
                 "en": "Aberlour 12 YO"
               },
-              "basePrice": 6030
+              "basePrice": 6030,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3072,7 +3192,8 @@
                 "kk": "Chivas Regal 18 YO",
                 "en": "Chivas Regal 18 YO"
               },
-              "basePrice": 8200
+              "basePrice": 8200,
+              "unit": "portion"
             }
           ]
         },
@@ -3090,7 +3211,8 @@
                 "kk": "Finlandia",
                 "en": "Finlandia"
               },
-              "basePrice": 1990
+              "basePrice": 1990,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3099,7 +3221,8 @@
                 "en": "Absolut"
               },
               "basePrice": 2140,
-              "photo": "images/bar.vodka.5.webp"
+              "photo": "images/bar.vodka.5.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3107,7 +3230,8 @@
                 "kk": "Русский Стандарт",
                 "en": "Russian Standard"
               },
-              "basePrice": 2240
+              "basePrice": 2240,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3115,7 +3239,8 @@
                 "kk": "Reyka",
                 "en": "Reyka"
               },
-              "basePrice": 2860
+              "basePrice": 2860,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3123,7 +3248,8 @@
                 "kk": "Absolut Elyx",
                 "en": "Absolut Elyx"
               },
-              "basePrice": 3720
+              "basePrice": 3720,
+              "unit": "portion"
             }
           ]
         },
@@ -3142,7 +3268,8 @@
                 "en": "Beefeater"
               },
               "basePrice": 1800,
-              "photo": "images/bar.gin.0.webp"
+              "photo": "images/bar.gin.0.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3150,7 +3277,8 @@
                 "kk": "Malfy Original",
                 "en": "Malfy Original"
               },
-              "basePrice": 2670
+              "basePrice": 2670,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3158,7 +3286,8 @@
                 "kk": "Hendrick’s",
                 "en": "Hendrick’s"
               },
-              "basePrice": 4790
+              "basePrice": 4790,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3166,7 +3295,8 @@
                 "kk": "Another Hendrick’s",
                 "en": "Another Hendrick’s"
               },
-              "basePrice": 4800
+              "basePrice": 4800,
+              "unit": "portion"
             }
           ]
         },
@@ -3185,7 +3315,8 @@
                 "en": "Olmeca Silver"
               },
               "basePrice": 1920,
-              "photo": "images/bar.tequila.0.webp"
+              "photo": "images/bar.tequila.0.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3194,7 +3325,8 @@
                 "en": "Olmeca Gold"
               },
               "basePrice": 1990,
-              "photo": "images/bar.tequila.1.webp"
+              "photo": "images/bar.tequila.1.webp",
+              "unit": "portion"
             },
             {
               "name": {
@@ -3202,7 +3334,8 @@
                 "kk": "El Jimador Blanco",
                 "en": "El Jimador Blanco"
               },
-              "basePrice": 2990
+              "basePrice": 2990,
+              "unit": "portion"
             },
             {
               "name": {
@@ -3210,7 +3343,8 @@
                 "kk": "El Jimador Reposado",
                 "en": "El Jimador Reposado"
               },
-              "basePrice": 3220
+              "basePrice": 3220,
+              "unit": "portion"
             }
           ]
         }
