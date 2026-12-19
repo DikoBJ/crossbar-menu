@@ -59,6 +59,16 @@
         "ru": "Бутылка",
         "kk": "Бөтелке",
         "en": "Bottle"
+      },
+      "tumbler": {
+        "ru": "Стакан",
+        "kk": "Стақан",
+        "en": "Glass"
+      },
+      "carafe": {
+        "ru": "Графин",
+        "kk": "Графин",
+        "en": "Carafe"
       }
     },
     "units": {
@@ -1869,11 +1879,11 @@
       },
       "sections": [
         {
-          "id": "coffee-tea",
+          "id": "coffee",
           "title": {
-            "ru": "Чай и кофе",
-            "kk": "Шай және кофе",
-            "en": "Tea and coffee"
+            "ru": "Кофе",
+            "kk": "Кофе",
+            "en": "Coffee"
           },
           "items": [
             {
@@ -1890,7 +1900,7 @@
                 "kk": "Эспрессо доппио",
                 "en": "Double espresso"
               },
-              "basePrice": 850
+              "basePrice": 900
             },
             {
               "name": {
@@ -1910,11 +1920,11 @@
             },
             {
               "name": {
-                "ru": "Капучино Мега",
-                "kk": "Капучино Мега",
-                "en": "Cappuccino Mega"
+                "ru": "Большой капучино",
+                "kk": "Үлкен капучино",
+                "en": "Large cappuccino"
               },
-              "basePrice": 1100
+              "basePrice": 1050
             },
             {
               "name": {
@@ -1926,11 +1936,43 @@
             },
             {
               "name": {
-                "ru": "Espresso tonic",
-                "kk": "Espresso tonic",
+                "ru": "Флэт уайт",
+                "kk": "Флэт уайт",
+                "en": "Flat white"
+              },
+              "basePrice": 1050
+            },
+            {
+              "name": {
+                "ru": "Мокко",
+                "kk": "Мокко",
+                "en": "Mocha"
+              },
+              "basePrice": 1650
+            },
+            {
+              "name": {
+                "ru": "Раф в ассортименте",
+                "kk": "Раф (түрлі дәмде)",
+                "en": "Raf coffee, assorted"
+              },
+              "basePrice": 1650
+            },
+            {
+              "name": {
+                "ru": "Эспрессо тоник",
+                "kk": "Эспрессо тоник",
                 "en": "Espresso tonic"
               },
               "basePrice": 1650
+            },
+            {
+              "name": {
+                "ru": "Горячий шоколад",
+                "kk": "Ыстық шоколад",
+                "en": "Hot chocolate"
+              },
+              "basePrice": 1640
             },
             {
               "name": {
@@ -1942,8 +1984,35 @@
             },
             {
               "name": {
+                "ru": "Ирландский кофе",
+                "kk": "Ирланд кофесі",
+                "en": "Irish coffee"
+              },
+              "basePrice": 2150
+            },
+            {
+              "name": {
+                "ru": "Молочные коктейли в ассортименте",
+                "kk": "Сүт коктейльдері (түрлі дәмде)",
+                "en": "Milkshakes, assorted"
+              },
+              "basePrice": 2200,
+              "photo": "images/bar.soft-drinks.11.webp"
+            }
+          ]
+        },
+        {
+          "id": "tea",
+          "title": {
+            "ru": "Чай",
+            "kk": "Шай",
+            "en": "Tea"
+          },
+          "items": [
+            {
+              "name": {
                 "ru": "Классический зеленый чай",
-                "kk": "Классикалық жасыл шай",
+                "kk": "Классикалық көк шай",
                 "en": "Classic green tea"
               },
               "description": {
@@ -1955,9 +2024,9 @@
             },
             {
               "name": {
-                "ru": "Черный чай",
-                "kk": "Қара шай",
-                "en": "Black tea"
+                "ru": "Черный классический чай",
+                "kk": "Классикалық қара шай",
+                "en": "Classic black tea"
               },
               "description": {
                 "ru": "1 л",
@@ -1968,18 +2037,18 @@
             },
             {
               "name": {
-                "ru": "Имбирный чай с мятой",
-                "kk": "Жалбызды зімбір шайы",
-                "en": "Ginger tea with mint"
+                "ru": "Имбирный чай",
+                "kk": "Зімбір шайы",
+                "en": "Ginger tea"
               },
-              "basePrice": 1600,
+              "basePrice": 2200,
               "photo": "images/bar.coffee-tea.10.webp"
             },
             {
               "name": {
-                "ru": "Облепиховый чай с мятой",
-                "kk": "Жалбызды шырғанақ шайы",
-                "en": "Sea buckthorn tea with mint"
+                "ru": "Облепиховый чай",
+                "kk": "Шырғанақ шайы",
+                "en": "Sea buckthorn tea"
               },
               "basePrice": 2200,
               "photo": "images/bar.coffee-tea.11.webp"
@@ -1995,7 +2064,7 @@
                 "kk": "Таңдауыңызша: классикалық немесе гибискусты.",
                 "en": "Choose classic or with hibiscus."
               },
-              "basePrice": 1700,
+              "basePrice": 2200,
               "photo": "images/bar.coffee-tea.12.webp"
             },
             {
@@ -2004,30 +2073,33 @@
                 "kk": "Ташкент шайы",
                 "en": "Tashkent tea"
               },
-              "basePrice": 1600,
+              "basePrice": 2200,
               "photo": "images/bar.coffee-tea.13.webp"
             },
             {
               "name": {
-                "ru": "Чай ягодный",
-                "kk": "Жидекті шай",
+                "ru": "Ягодный чай",
+                "kk": "Жидек шайы",
                 "en": "Berry tea"
               },
-              "basePrice": 1600,
+              "basePrice": 2200,
               "photo": "images/bar.coffee-tea.14.webp"
             },
             {
               "name": {
-                "ru": "Молоко к чаю",
-                "kk": "Шайға сүт",
-                "en": "Milk for tea"
+                "ru": "Чай «Дикая вишня»",
+                "kk": "«Жабайы шие» шайы",
+                "en": "Wild cherry tea"
               },
-              "description": {
-                "ru": "50 мл",
-                "kk": "50 мл",
-                "en": "50 ml"
+              "basePrice": 2200
+            },
+            {
+              "name": {
+                "ru": "Чай с чабрецом",
+                "kk": "Жебір шөп қосылған шай",
+                "en": "Thyme tea"
               },
-              "basePrice": 150
+              "basePrice": 2200
             },
             {
               "name": {
@@ -2035,38 +2107,206 @@
                 "kk": "Шайға лимон",
                 "en": "Lemon for tea"
               },
-              "description": {
-                "ru": "50 г",
-                "kk": "50 г",
-                "en": "50 g"
-              },
-              "basePrice": 250
+              "basePrice": 300
             },
             {
               "name": {
-                "ru": "Мед",
-                "kk": "Бал",
-                "en": "Honey"
+                "ru": "Мед к чаю",
+                "kk": "Шайға бал",
+                "en": "Honey for tea"
               },
-              "description": {
-                "ru": "50 г",
-                "kk": "50 г",
-                "en": "50 g"
-              },
-              "basePrice": 200
+              "basePrice": 300
             },
             {
               "name": {
-                "ru": "Сиропы",
-                "kk": "Сироптар",
-                "en": "Syrups"
+                "ru": "Молоко к чаю",
+                "kk": "Шайға сүт",
+                "en": "Milk for tea"
+              },
+              "basePrice": 300
+            },
+            {
+              "name": {
+                "ru": "Сливки к чаю",
+                "kk": "Шайға кілегей",
+                "en": "Cream for tea"
+              },
+              "basePrice": 300
+            },
+            {
+              "name": {
+                "ru": "Мята к чаю",
+                "kk": "Шайға жалбыз",
+                "en": "Mint for tea"
+              },
+              "basePrice": 300
+            },
+            {
+              "name": {
+                "ru": "Сиропы в ассортименте",
+                "kk": "Сироптар (түрлі дәмде)",
+                "en": "Syrups, assorted"
+              },
+              "basePrice": 300
+            }
+          ]
+        },
+        {
+          "id": "lemonades",
+          "title": {
+            "ru": "Лимонады и смузи",
+            "kk": "Лимонадтар мен смузи",
+            "en": "Lemonades and smoothies"
+          },
+          "items": [
+            {
+              "name": {
+                "ru": "Классический лимонад",
+                "kk": "Классикалық лимонад",
+                "en": "Classic lemonade"
+              },
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ]
+            },
+            {
+              "name": {
+                "ru": "Ягодный лимонад",
+                "kk": "Жидек лимонады",
+                "en": "Berry lemonade"
               },
               "description": {
-                "ru": "20 мл",
-                "kk": "20 мл",
-                "en": "20 ml"
+                "ru": "Вишня, смородина, базилик, мята.",
+                "kk": "Шие, қарақат, райхан, жалбыз.",
+                "en": "Cherry, currant, basil, mint."
               },
-              "basePrice": 150
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ],
+              "photo": "images/bar.soft-drinks.6.webp"
+            },
+            {
+              "name": {
+                "ru": "Киви-яблоко",
+                "kk": "Киви-алма",
+                "en": "Kiwi-apple"
+              },
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ]
+            },
+            {
+              "name": {
+                "ru": "Манго-апельсин",
+                "kk": "Манго-апельсин",
+                "en": "Mango-orange"
+              },
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ]
+            },
+            {
+              "name": {
+                "ru": "Манго-маракуйя",
+                "kk": "Манго-маракуйя",
+                "en": "Mango-passion fruit"
+              },
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ]
+            },
+            {
+              "name": {
+                "ru": "Мохито безалкогольный",
+                "kk": "Алкогольсіз мохито",
+                "en": "Virgin mojito"
+              },
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ]
+            },
+            {
+              "name": {
+                "ru": "Домашний морс",
+                "kk": "Үй морсы",
+                "en": "Homemade berry drink"
+              },
+              "variants": [
+                {
+                  "label": "tumbler",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "carafe",
+                  "basePrice": 2800
+                }
+              ]
+            },
+            {
+              "name": {
+                "ru": "Манго шейк",
+                "kk": "Манго шейк",
+                "en": "Mango shake"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Ягодный смузи",
+                "kk": "Жидек смузиі",
+                "en": "Berry smoothie"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Айс-ти 0,5 л в ассортименте",
+                "kk": "Айс-ти 0,5 л (түрлі дәмде)",
+                "en": "Iced tea 0.5 l, assorted"
+              },
+              "basePrice": 1490
             }
           ]
         },
@@ -2091,12 +2331,12 @@
               },
               "variants": [
                 {
-                  "label": "0,5 {l}",
-                  "basePrice": 1100
-                },
-                {
                   "label": "0,33 {l}",
                   "basePrice": 850
+                },
+                {
+                  "label": "0,5 {l}",
+                  "basePrice": 1100
                 }
               ],
               "photo": "images/bar.soft-drinks.0.webp"
@@ -2117,108 +2357,64 @@
             },
             {
               "name": {
-                "ru": "Рычал Су",
-                "kk": "Рычал Су",
-                "en": "Rychal Su"
+                "ru": "Coca-Cola 0,25 л",
+                "kk": "Coca-Cola 0,25 л",
+                "en": "Coca-Cola 0.25 l"
               },
-              "description": {
-                "ru": "Газированная минеральная вода",
-                "kk": "Газдалған минералды су",
-                "en": "Sparkling mineral water"
-              },
-              "basePrice": 1100
+              "basePrice": 1200,
+              "photo": "images/bar.soft-drinks.9.webp"
             },
             {
               "name": {
-                "ru": "Казбек",
-                "kk": "Казбек",
-                "en": "Kazbek"
+                "ru": "Schweppes Tonic",
+                "kk": "Schweppes Tonic",
+                "en": "Schweppes Tonic"
               },
-              "description": {
-                "ru": "Минеральная вода Кавказа",
-                "kk": "Кавказдың минералды суы",
-                "en": "Mineral water from the Caucasus"
-              },
-              "basePrice": 900
+              "basePrice": 1200,
+              "photo": "images/bar.soft-drinks.10.webp"
             },
             {
               "name": {
-                "ru": "Ягодный морс",
-                "kk": "Жидек морсы",
-                "en": "Berry mors"
+                "ru": "Лимонад «Тархун»",
+                "kk": "«Тархун» лимонады",
+                "en": "Tarragon lemonade"
               },
-              "description": {
-                "ru": "Ягодный морс с добавлением цитрусовых.",
-                "kk": "Цитрус қосылған жидек морсы.",
-                "en": "Berry juice drink with citrus."
-              },
-              "variants": [
-                {
-                  "label": "0,3 {l}",
-                  "basePrice": 800
-                },
-                {
-                  "label": "1 {l}",
-                  "basePrice": 1900
-                }
-              ]
+              "basePrice": 1490
             },
             {
               "name": {
-                "ru": "Лимонад Kazbek",
-                "kk": "Kazbek лимонады",
-                "en": "Kazbek lemonade"
+                "ru": "Набеглави",
+                "kk": "Набеглави",
+                "en": "Nabeglavi"
               },
               "description": {
-                "ru": "На выбор: апельсин, гранат, вишня.",
-                "kk": "Таңдауыңызша: апельсин, анар, шие.",
-                "en": "Choose orange, pomegranate or cherry."
+                "ru": "Минеральная вода",
+                "kk": "Минералды су",
+                "en": "Mineral water"
               },
-              "basePrice": 1500
+              "basePrice": 1990
             },
             {
               "name": {
-                "ru": "Ягодный лимонад",
-                "kk": "Жидекті лимонад",
-                "en": "Berry lemonade"
+                "ru": "Red Bull",
+                "kk": "Red Bull",
+                "en": "Red Bull"
               },
-              "description": {
-                "ru": "Вишня, смородина, базилик, мята.",
-                "kk": "Шие, қарақат, райхан, жалбыз.",
-                "en": "Cherry, currant, basil, mint."
-              },
-              "variants": [
-                {
-                  "label": "0,8 {l}",
-                  "basePrice": 2800
-                }
-              ],
-              "photo": "images/bar.soft-drinks.6.webp"
+              "basePrice": 1590
             },
             {
               "name": {
-                "ru": "Фирменные лимонады",
-                "kk": "Фирмалық лимонадтар",
-                "en": "House lemonades"
+                "ru": "Red Bull без сахара",
+                "kk": "Қантсыз Red Bull",
+                "en": "Red Bull Sugarfree"
               },
-              "description": {
-                "ru": "Цитрус, манго-маракуйя, тропик, мохито, киви-ананас.",
-                "kk": "Цитрус, манго-маракуйя, тропик, мохито, киви-ананас.",
-                "en": "Citrus, mango–passion fruit, tropical, mojito, kiwi-pineapple."
-              },
-              "basePrice": 2550,
-              "photo": "images/bar.soft-drinks.7.webp"
+              "basePrice": 1590
             },
             {
               "name": {
-                "ru": "Сок ArtShani",
-                "kk": "ArtShani шырыны",
-                "en": "ArtShani juice"
-              },
-              "description": {
-                "ru": "Вкусы на выбор: апельсин, яблоко, вишня, томат.",
-                "kk": "Таңдауыңызша дәмдер: апельсин, алма, шие, қызанақ.",
-                "en": "Choice of flavors: orange, apple, cherry or tomato."
+                "ru": "Сок в ассортименте",
+                "kk": "Шырын (түрлі дәмде)",
+                "en": "Juice, assorted"
               },
               "variants": [
                 {
@@ -2226,42 +2422,18 @@
                   "basePrice": 1300
                 },
                 {
+                  "label": "0,45 {l}",
+                  "basePrice": 1500
+                },
+                {
+                  "label": "0,75 {l}",
+                  "basePrice": 2500
+                },
+                {
                   "label": "1 {l}",
                   "basePrice": 2900
                 }
               ]
-            },
-            {
-              "name": {
-                "ru": "Coca-Cola",
-                "kk": "Coca-Cola",
-                "en": "Coca-Cola"
-              },
-              "description": {
-                "ru": "На выбор: стандартная или без сахара.",
-                "kk": "Таңдауыңызша: стандартты немесе қантсыз.",
-                "en": "Choose regular or sugar-free."
-              },
-              "basePrice": 1100,
-              "photo": "images/bar.soft-drinks.9.webp"
-            },
-            {
-              "name": {
-                "ru": "Schweppes",
-                "kk": "Schweppes",
-                "en": "Schweppes"
-              },
-              "basePrice": 1100,
-              "photo": "images/bar.soft-drinks.10.webp"
-            },
-            {
-              "name": {
-                "ru": "Молочные коктейли",
-                "kk": "Сүт коктейльдері",
-                "en": "Milkshakes"
-              },
-              "basePrice": 2050,
-              "photo": "images/bar.soft-drinks.11.webp"
             }
           ]
         },
@@ -2275,225 +2447,30 @@
           "items": [
             {
               "name": {
-                "ru": "Золотой мяч",
-                "kk": "Алтын доп",
-                "en": "Golden ball"
-              },
-              "description": {
-                "ru": "Сливочно-карамельный коктейль с ароматным ромом и лимонной свежестью, создающий гармонию сладкого и цитрусового.",
-                "kk": "Хош иісті ром мен лимон балғындығы бар кілегейлі-карамельді коктейль, тәтті мен цитрустың үйлесімі.",
-                "en": "A creamy caramel cocktail with aromatic rum and lemon freshness, a balance of sweet and citrus."
-              },
-              "basePrice": 2100,
-              "tag": "new",
-              "photo": "images/bar.cocktails.0.webp"
-            },
-            {
-              "name": {
-                "ru": "Финальный свисток",
-                "kk": "Соңғы ысқырық",
-                "en": "Final whistle"
-              },
-              "description": {
-                "ru": "Насыщенный коктейль на основе белого и темного рома с мартини, апельсиновым соком и лаймом, завершающий вечер ярким вкусом.",
-                "kk": "Ақ және қара ром, мартини, апельсин шырыны мен лайм негізіндегі қою коктейль, кешті ашық дәммен аяқтайды.",
-                "en": "A rich cocktail of white and dark rum with martini, orange juice and lime, with a bright finish to the evening."
-              },
-              "basePrice": 2100,
-              "tag": "new"
-            },
-            {
-              "name": {
-                "ru": "Prosecco Royal",
-                "kk": "Prosecco Royal",
-                "en": "Prosecco Royal"
-              },
-              "description": {
-                "ru": "Экзотический коктейль с пюре манго и маракуйи на основе просекко дарит сочный вкус тропиков в игристом исполнении.",
-                "kk": "Манго мен маракуйя езбесі қосылған просекко негізіндегі экзотикалық коктейль тропиктің шырынды дәмін көпіршікті түрде сыйлайды.",
-                "en": "An exotic prosecco cocktail with mango and passion fruit purée, a juicy taste of the tropics in sparkling form."
-              },
-              "basePrice": 2500,
-              "photo": "images/bar.cocktails.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Вишневый закат",
-                "kk": "Шие күнбатысы",
-                "en": "Cherry sunset"
-              },
-              "description": {
-                "ru": "Martini bianco, Jack Daniel’s, морс, лимон.",
-                "kk": "Martini bianco, Jack Daniel’s, морс, лимон.",
-                "en": "Martini bianco, Jack Daniel’s, berry juice, lemon."
-              },
-              "basePrice": 2200,
-              "photo": "images/bar.cocktails.3.webp"
-            },
-            {
-              "name": {
-                "ru": "Negroni grapefruit",
-                "kk": "Negroni grapefruit",
-                "en": "Negroni grapefruit"
-              },
-              "description": {
-                "ru": "Beefeater, Martini bitter, сироп, лимонный сок.",
-                "kk": "Beefeater, Martini bitter, сироп, лимон шырыны.",
-                "en": "Beefeater, Martini bitter, syrup, lemon juice."
-              },
-              "basePrice": 1700,
-              "photo": "images/bar.cocktails.4.webp"
-            },
-            {
-              "name": {
-                "ru": "Martini spritz",
-                "kk": "Martini spritz",
-                "en": "Martini spritz"
-              },
-              "description": {
-                "ru": "Легкий аперитив, где игристое просекко встречается с яркой горчинкой и цитрусовой свежестью Martini Fiero.",
-                "kk": "Көпіршікті просекко Martini Fiero-ның ашық ащылығы мен цитрус балғындығымен кездесетін жеңіл аперитив.",
-                "en": "A light aperitif where sparkling prosecco meets the bright bitterness and citrus freshness of Martini Fiero."
-              },
-              "basePrice": 4100,
-              "photo": "images/bar.cocktails.5.webp"
-            },
-            {
-              "name": {
-                "ru": "Cosmopolitan",
-                "kk": "Cosmopolitan",
-                "en": "Cosmopolitan"
-              },
-              "description": {
-                "ru": "Водка Absolut, Cointreau, лимонный сок, морс.",
-                "kk": "Absolut арағы, Cointreau, лимон шырыны, морс.",
-                "en": "Absolut vodka, Cointreau, lemon juice, berry juice."
-              },
-              "basePrice": 2600,
-              "photo": "images/bar.cocktails.6.webp"
-            },
-            {
-              "name": {
-                "ru": "Tequila sunrise",
-                "kk": "Tequila sunrise",
-                "en": "Tequila sunrise"
-              },
-              "description": {
-                "ru": "Яркий и сочный коктейль, где текила, апельсин и гренадин создают неповторимый «вкус утра».",
-                "kk": "Текила, апельсин және гренадин «таңның дәмін» жасайтын ашық әрі шырынды коктейль.",
-                "en": "A bright, juicy cocktail where tequila, orange and grenadine create an unique “taste of morning”."
-              },
-              "basePrice": 2200
-            },
-            {
-              "name": {
-                "ru": "Long Island iced tea",
-                "kk": "Long Island iced tea",
-                "en": "Long Island iced tea"
-              },
-              "description": {
-                "ru": "Absolut, Cointreau, Beefeater, Bacardi Carta Blanca, Olmeca Blanco, Coca-Cola, лайм.",
-                "kk": "Absolut, Cointreau, Beefeater, Bacardi Carta Blanca, Olmeca Blanco, Coca-Cola, лайм.",
-                "en": "Absolut, Cointreau, Beefeater, Bacardi Carta Blanca, Olmeca Blanco, Coca-Cola, lime."
-              },
-              "basePrice": 4200,
-              "photo": "images/bar.cocktails.8.webp"
-            },
-            {
-              "name": {
-                "ru": "Sex on the beach",
-                "kk": "Sex on the beach",
-                "en": "Sex on the beach"
-              },
-              "description": {
-                "ru": "Peachtree, Absolut, апельсиновый сок, морс.",
-                "kk": "Peachtree, Absolut, апельсин шырыны, морс.",
-                "en": "Peachtree, Absolut, orange juice, berry juice."
-              },
-              "basePrice": 3400
-            },
-            {
-              "name": {
-                "ru": "Mai tai",
-                "kk": "Mai tai",
-                "en": "Mai tai"
-              },
-              "description": {
-                "ru": "Bacardi black, Cointreau, Amaretto, гренадин, апельсиновый сок.",
-                "kk": "Bacardi black, Cointreau, amaretto, Grenadine, апельсин шырыны.",
-                "en": "Bacardi black, Cointreau, amaretto, grenadine, orange juice."
-              },
-              "basePrice": 4300
-            },
-            {
-              "name": {
-                "ru": "B-52",
-                "kk": "B-52",
-                "en": "B-52"
-              },
-              "description": {
-                "ru": "Kahlua, Baileys, Cointreau.",
-                "kk": "Kahlua, Baileys, Cointreau.",
-                "en": "Kahlua, Baileys, Cointreau."
-              },
-              "basePrice": 2400,
-              "photo": "images/bar.cocktails.11.webp"
-            },
-            {
-              "name": {
-                "ru": "Mojito",
-                "kk": "Mojito",
+                "ru": "Мохито",
+                "kk": "Мохито",
                 "en": "Mojito"
               },
-              "description": {
-                "ru": "Bacardi, лайм, сахар, содовая и мята.",
-                "kk": "Bacardi, лайм, қант, сода және жалбыз.",
-                "en": "Bacardi, lime, sugar, soda and mint."
-              },
-              "basePrice": 1900,
+              "basePrice": 3500,
               "photo": "images/bar.cocktails.12.webp"
             },
             {
               "name": {
-                "ru": "MARTINI FIERO&Tonic",
-                "kk": "MARTINI FIERO&Tonic",
-                "en": "MARTINI FIERO&Tonic"
-              },
-              "description": {
-                "ru": "Martini Fiero, Schweppes.",
-                "kk": "Martini Fiero, Schweppes.",
-                "en": "Martini Fiero, Schweppes."
-              },
-              "basePrice": 3100,
-              "photo": "images/bar.cocktails.13.webp"
-            },
-            {
-              "name": {
-                "ru": "Gin & tonic",
-                "kk": "Gin & tonic",
+                "ru": "Джин-тоник",
+                "kk": "Джин-тоник",
                 "en": "Gin & tonic"
               },
-              "description": {
-                "ru": "Классический освежающий коктейль с легкой горчинкой тоника, ароматом джина и свежестью лайма.",
-                "kk": "Тониктің жеңіл ащылығы, джиннің хош иісі және лайм балғындығы бар классикалық сергітетін коктейль.",
-                "en": "A classic refreshing cocktail with the light bitterness of tonic, the aroma of gin and the freshness of lime."
-              },
-              "basePrice": 2600,
+              "basePrice": 3500,
               "photo": "images/bar.cocktails.14.webp"
             },
             {
               "name": {
-                "ru": "Raspberry daiquiri",
-                "kk": "Raspberry daiquiri",
-                "en": "Raspberry daiquiri"
+                "ru": "Космополитен",
+                "kk": "Космополитен",
+                "en": "Cosmopolitan"
               },
-              "description": {
-                "ru": "Bacardi Carta Blanca, лайм, малиновое пюре.",
-                "kk": "Bacardi Carta Blanca, лайм, таңқурай езбесі.",
-                "en": "Bacardi Carta Blanca, lime, raspberry purée."
-              },
-              "basePrice": 2000,
-              "photo": "images/bar.cocktails.15.webp"
+              "basePrice": 3500,
+              "photo": "images/bar.cocktails.6.webp"
             },
             {
               "name": {
@@ -2501,8 +2478,90 @@
                 "kk": "Қанды Мэри",
                 "en": "Bloody Mary"
               },
-              "basePrice": 2500,
+              "basePrice": 3500,
               "photo": "images/bar.cocktails.16.webp"
+            },
+            {
+              "name": {
+                "ru": "Лонг-Айленд",
+                "kk": "Лонг-Айленд",
+                "en": "Long Island iced tea"
+              },
+              "basePrice": 3500,
+              "photo": "images/bar.cocktails.8.webp"
+            },
+            {
+              "name": {
+                "ru": "Маргарита",
+                "kk": "Маргарита",
+                "en": "Margarita"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Май-тай",
+                "kk": "Май-тай",
+                "en": "Mai tai"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Негрони",
+                "kk": "Негрони",
+                "en": "Negroni"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Секс на пляже",
+                "kk": "Жағажайдағы секс",
+                "en": "Sex on the beach"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Текила санрайз",
+                "kk": "Текила санрайз",
+                "en": "Tequila sunrise"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Виски сауэр",
+                "kk": "Виски сауэр",
+                "en": "Whisky sour"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Черный русский",
+                "kk": "Қара орыс",
+                "en": "Black Russian"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "Текила бланко",
+                "kk": "Текила бланко",
+                "en": "Tequila blanco"
+              },
+              "basePrice": 3500
+            },
+            {
+              "name": {
+                "ru": "B-52 (шот)",
+                "kk": "B-52 (шот)",
+                "en": "B-52 (shot)"
+              },
+              "basePrice": 2400,
+              "photo": "images/bar.cocktails.11.webp"
             }
           ]
         },
@@ -2516,198 +2575,159 @@
           "items": [
             {
               "name": {
-                "ru": "El Chivo Sauvignon blanc",
-                "kk": "El Chivo Sauvignon blanc",
-                "en": "El Chivo Sauvignon blanc"
+                "ru": "Tollo Gufo Pinot Grigio",
+                "kk": "Tollo Gufo Pinot Grigio",
+                "en": "Tollo Gufo Pinot Grigio"
               },
               "description": {
-                "ru": "Белое сухое чилийское вино",
-                "kk": "Чилилік ақ құрғақ шарап",
-                "en": "Chilean dry white wine"
+                "ru": "Белое вино",
+                "kk": "Ақ шарап",
+                "en": "White wine"
               },
-              "basePrice": 12300,
-              "photo": "images/bar.wine.0.webp"
+              "basePrice": 10200
             },
             {
               "name": {
-                "ru": "Le Filou",
-                "kk": "Le Filou",
-                "en": "Le Filou"
+                "ru": "Savel Branco Vinho Verde",
+                "kk": "Savel Branco Vinho Verde",
+                "en": "Savel Branco Vinho Verde"
               },
               "description": {
-                "ru": "Белое сухое французское вино",
-                "kk": "Францияның ақ құрғақ шарабы",
-                "en": "French dry white wine"
+                "ru": "Белое вино",
+                "kk": "Ақ шарап",
+                "en": "White wine"
               },
-              "variants": [
-                {
-                  "label": "glass",
-                  "basePrice": 2650
-                },
-                {
-                  "label": "bottle",
-                  "basePrice": 13000
-                }
-              ]
+              "basePrice": 12060
             },
             {
               "name": {
-                "ru": "Domaine Sainte Cécile",
-                "kk": "Domaine Sainte Cécile",
-                "en": "Domaine Sainte Cécile"
+                "ru": "Devil’s Rock Riesling",
+                "kk": "Devil’s Rock Riesling",
+                "en": "Devil’s Rock Riesling"
               },
               "description": {
-                "ru": "Белое сухое французское вино",
-                "kk": "Францияның ақ құрғақ шарабы",
-                "en": "French dry white wine"
+                "ru": "Белое вино",
+                "kk": "Ақ шарап",
+                "en": "White wine"
               },
-              "basePrice": 16000
+              "basePrice": 11590
             },
             {
               "name": {
-                "ru": "Domaine Sainte Cécile",
-                "kk": "Domaine Sainte Cécile",
-                "en": "Domaine Sainte Cécile"
+                "ru": "Moana Sauvignon Blanc",
+                "kk": "Moana Sauvignon Blanc",
+                "en": "Moana Sauvignon Blanc"
               },
               "description": {
-                "ru": "Красное сухое французское вино",
-                "kk": "Францияның қызыл құрғақ шарабы",
-                "en": "French dry red wine"
+                "ru": "Белое вино",
+                "kk": "Ақ шарап",
+                "en": "White wine"
               },
-              "basePrice": 18000,
-              "photo": "images/bar.wine.3.webp"
+              "basePrice": 21000
             },
             {
               "name": {
-                "ru": "Киндзмараули",
-                "kk": "Киндзмараули",
-                "en": "Kindzmarauli"
+                "ru": "Varvaglione MOI Chardonnay",
+                "kk": "Varvaglione MOI Chardonnay",
+                "en": "Varvaglione MOI Chardonnay"
               },
               "description": {
-                "ru": "Красное полусладкое грузинское вино",
-                "kk": "Грузияның қызыл жартылай тәтті шарабы",
-                "en": "Georgian semi-sweet red wine"
+                "ru": "Белое вино",
+                "kk": "Ақ шарап",
+                "en": "White wine"
               },
-              "variants": [
-                {
-                  "label": "glass",
-                  "basePrice": 2250
-                },
-                {
-                  "label": "bottle",
-                  "basePrice": 10800
-                }
-              ],
-              "photo": "images/bar.wine.4.webp"
+              "basePrice": 22260
             },
             {
               "name": {
-                "ru": "Charton Rouge Moelleux",
-                "kk": "Charton Rouge Moelleux",
-                "en": "Charton Rouge Moelleux"
+                "ru": "Sun Gate Cabernet Sauvignon",
+                "kk": "Sun Gate Cabernet Sauvignon",
+                "en": "Sun Gate Cabernet Sauvignon"
               },
               "description": {
-                "ru": "Красное полусладкое/сухое французское вино",
-                "kk": "Францияның қызыл жартылай тәтті/құрғақ шарабы",
-                "en": "French semi-sweet/dry red wine"
+                "ru": "Красное вино",
+                "kk": "Қызыл шарап",
+                "en": "Red wine"
               },
-              "variants": [
-                {
-                  "label": "glass",
-                  "basePrice": 2100
-                },
-                {
-                  "label": "bottle",
-                  "basePrice": 9300
-                }
-              ]
+              "basePrice": 10710
             },
             {
               "name": {
-                "ru": "Carlo Rossi California Red",
-                "kk": "Carlo Rossi California Red",
-                "en": "Carlo Rossi California Red"
+                "ru": "Varvaglione MOI Primitivo",
+                "kk": "Varvaglione MOI Primitivo",
+                "en": "Varvaglione MOI Primitivo"
               },
-              "basePrice": 7900
+              "description": {
+                "ru": "Красное вино",
+                "kk": "Қызыл шарап",
+                "en": "Red wine"
+              },
+              "basePrice": 16990
+            },
+            {
+              "name": {
+                "ru": "Loire Propriétés 360 Pinot Noir",
+                "kk": "Loire Propriétés 360 Pinot Noir",
+                "en": "Loire Propriétés 360 Pinot Noir"
+              },
+              "description": {
+                "ru": "Красное вино",
+                "kk": "Қызыл шарап",
+                "en": "Red wine"
+              },
+              "basePrice": 18200
+            },
+            {
+              "name": {
+                "ru": "Barbanera RIRO Toscana Rosso",
+                "kk": "Barbanera RIRO Toscana Rosso",
+                "en": "Barbanera RIRO Toscana Rosso"
+              },
+              "description": {
+                "ru": "Красное вино",
+                "kk": "Қызыл шарап",
+                "en": "Red wine"
+              },
+              "basePrice": 31900
+            },
+            {
+              "name": {
+                "ru": "Mateus Rosé Original",
+                "kk": "Mateus Rosé Original",
+                "en": "Mateus Rosé Original"
+              },
+              "description": {
+                "ru": "Розовое вино",
+                "kk": "Қызғылт шарап",
+                "en": "Rosé wine"
+              },
+              "basePrice": 13990
             }
           ]
         },
         {
           "id": "sparkling",
           "title": {
-            "ru": "Игристое вино и шампанское",
-            "kk": "Көпіршікті шарап және шампан",
-            "en": "Sparkling wine and champagne"
+            "ru": "Игристое вино",
+            "kk": "Көпіршікті шарап",
+            "en": "Sparkling wine"
           },
           "items": [
             {
               "name": {
-                "ru": "MARTINI Prosecco DOC",
-                "kk": "MARTINI Prosecco DOC",
-                "en": "MARTINI Prosecco DOC"
+                "ru": "Serena Asti",
+                "kk": "Serena Asti",
+                "en": "Serena Asti"
               },
-              "description": {
-                "ru": "Итальянское игристое сухое вино.",
-                "kk": "Италияның көпіршікті құрғақ шарабы.",
-                "en": "Italian dry sparkling wine."
-              },
-              "variants": [
-                {
-                  "label": "bottle",
-                  "basePrice": 14400
-                },
-                {
-                  "label": "glass",
-                  "basePrice": 2600
-                }
-              ],
-              "photo": "images/bar.sparkling.0.webp"
+              "basePrice": 13870
             },
             {
               "name": {
-                "ru": "MARTINI Asti",
-                "kk": "MARTINI Asti",
-                "en": "MARTINI Asti"
+                "ru": "Crémant de Loire Brut",
+                "kk": "Crémant de Loire Brut",
+                "en": "Crémant de Loire Brut"
               },
-              "description": {
-                "ru": "Итальянское игристое сладкое вино",
-                "kk": "Италияның көпіршікті тәтті шарабы",
-                "en": "Italian sweet sparkling wine"
-              },
-              "basePrice": 14400,
-              "photo": "images/bar.sparkling.1.webp"
-            },
-            {
-              "name": {
-                "ru": "Lambrusco Rosso, Bianco",
-                "kk": "Lambrusco Rosso, Bianco",
-                "en": "Lambrusco Rosso, Bianco"
-              },
-              "basePrice": 6500,
-              "photo": "images/bar.sparkling.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Lambrusco rosso",
-                "kk": "Lambrusco rosso",
-                "en": "Lambrusco rosso"
-              },
-              "basePrice": 6500,
-              "photo": "images/bar.sparkling.3.webp"
-            },
-            {
-              "name": {
-                "ru": "Villa Sandi Dolce Spumante",
-                "kk": "Villa Sandi Dolce Spumante",
-                "en": "Villa Sandi Dolce Spumante"
-              },
-              "description": {
-                "ru": "Сладкое белое игристое вино",
-                "kk": "Тәтті ақ көпіршікті шарап",
-                "en": "Sweet white sparkling wine"
-              },
-              "basePrice": 20000,
-              "photo": "images/bar.sparkling.4.webp"
+              "basePrice": 21560
             }
           ]
         },
@@ -2721,270 +2741,142 @@
           "items": [
             {
               "name": {
-                "ru": "Эльф Бавария (разливное)",
-                "kk": "Эльф Бавария (құйма сыра)",
-                "en": "Elf Bavaria (draft)"
+                "ru": "Heineken (разливное)",
+                "kk": "Heineken (құйма сыра)",
+                "en": "Heineken (draft)"
               },
-              "variants": [
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 1500
-                },
-                {
-                  "label": "3 {l}",
-                  "basePrice": 8700
-                }
-              ]
+              "basePrice": 1210
             },
             {
               "name": {
-                "ru": "Bud",
-                "kk": "Bud",
-                "en": "Bud"
+                "ru": "Budvar (разливное)",
+                "kk": "Budvar (құйма сыра)",
+                "en": "Budvar (draft)"
               },
-              "variants": [
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 1750
-                },
-                {
-                  "label": "3 {l}",
-                  "basePrice": 10000
-                }
-              ]
+              "basePrice": 1490
             },
             {
               "name": {
-                "ru": "Heineken",
-                "kk": "Heineken",
-                "en": "Heineken"
+                "ru": "Erdinger (разливное)",
+                "kk": "Erdinger (құйма сыра)",
+                "en": "Erdinger (draft)"
               },
-              "variants": [
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 1500
-                },
-                {
-                  "label": "3 {l}",
-                  "basePrice": 8700
-                }
-              ]
+              "basePrice": 1490
             },
             {
               "name": {
-                "ru": "Line brew premium lager",
-                "kk": "Line brew premium lager",
-                "en": "Line brew premium lager"
+                "ru": "Paulaner (разливное)",
+                "kk": "Paulaner (құйма сыра)",
+                "en": "Paulaner (draft)"
               },
-              "variants": [
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 1550
-                },
-                {
-                  "label": "3 {l}",
-                  "basePrice": 9000
-                }
-              ]
+              "basePrice": 4100
             },
             {
               "name": {
-                "ru": "Spaten",
-                "kk": "Spaten",
-                "en": "Spaten"
+                "ru": "Guinness (разливное)",
+                "kk": "Guinness (құйма сыра)",
+                "en": "Guinness (draft)"
               },
-              "basePrice": 3700
+              "basePrice": 4520
             },
             {
               "name": {
-                "ru": "Эльф Бавария (бутылочное)",
-                "kk": "Эльф Бавария (бөтелкедегі)",
-                "en": "Elf Bavaria (bottled)"
+                "ru": "London Pride",
+                "kk": "London Pride",
+                "en": "London Pride"
               },
-              "basePrice": 1300
+              "basePrice": 2490
             },
             {
               "name": {
-                "ru": "Gallagher",
-                "kk": "Gallagher",
-                "en": "Gallagher"
+                "ru": "Asahi Super Dry",
+                "kk": "Asahi Super Dry",
+                "en": "Asahi Super Dry"
               },
-              "description": {
-                "ru": "Светлый лагер",
-                "kk": "Ашық лагер",
-                "en": "Light lager"
-              },
-              "basePrice": 1200
+              "basePrice": 2540
             },
             {
               "name": {
-                "ru": "Казбек Бавария",
-                "kk": "Казбек Бавария",
-                "en": "Kazbek Bavaria"
+                "ru": "Blue Moon",
+                "kk": "Blue Moon",
+                "en": "Blue Moon"
               },
-              "description": {
-                "ru": "На выбор: фильтрованное светлое, нефильтрованное светлое, фильтрованное темное.",
-                "kk": "Таңдауыңызша: сүзілген ашық, сүзілмеген ашық, сүзілген қара.",
-                "en": "Choose filtered light, unfiltered light or filtered dark."
-              },
-              "basePrice": 1500
+              "basePrice": 2540
             },
             {
               "name": {
-                "ru": "Estrella Damm",
-                "kk": "Estrella Damm",
-                "en": "Estrella Damm"
+                "ru": "Staropramen Premium",
+                "kk": "Staropramen Premium",
+                "en": "Staropramen Premium"
               },
-              "basePrice": 2900
+              "basePrice": 2800
             },
             {
               "name": {
-                "ru": "Безалкогольный «Эльф»",
-                "kk": "Алкогольсіз эльф",
-                "en": "Non-alcoholic Elf"
+                "ru": "Paulaner Lager",
+                "kk": "Paulaner Lager",
+                "en": "Paulaner Lager"
               },
-              "basePrice": 1300
+              "basePrice": 2980
             },
             {
               "name": {
-                "ru": "Бавария безалкогольное",
-                "kk": "Алкогольсіз Бавария",
-                "en": "Bavaria non-alcoholic"
+                "ru": "Belhaven Black",
+                "kk": "Belhaven Black",
+                "en": "Belhaven Black"
               },
-              "description": {
-                "ru": "Светлое, фильтрованное.",
-                "kk": "Ашық, сүзілген.",
-                "en": "Light, filtered."
-              },
-              "basePrice": 1500
+              "basePrice": 3790
             },
             {
               "name": {
-                "ru": "Gallagher 0",
-                "kk": "Gallagher 0",
-                "en": "Gallagher 0"
+                "ru": "Paulaner безалкогольное",
+                "kk": "Paulaner алкогольсіз",
+                "en": "Paulaner non-alcoholic"
               },
-              "basePrice": 1200
+              "basePrice": 3920
             },
             {
               "name": {
-                "ru": "Heineken безалкогольное",
-                "kk": "Алкогольсіз Heineken",
-                "en": "Heineken non-alcoholic"
+                "ru": "Сидр безалкогольный",
+                "kk": "Алкогольсіз сидр",
+                "en": "Non-alcoholic cider"
               },
-              "basePrice": 1900
-            },
-            {
-              "name": {
-                "ru": "Double Tree",
-                "kk": "Double Tree",
-                "en": "Double Tree"
-              },
-              "description": {
-                "ru": "Яблочный полусухой сидр.",
-                "kk": "Алмалы жартылай құрғақ сидр.",
-                "en": "Semi-dry apple cider."
-              },
-              "basePrice": 1500
-            },
-            {
-              "name": {
-                "ru": "Double Tree PR",
-                "kk": "Double Tree PR",
-                "en": "Double Tree PR"
-              },
-              "description": {
-                "ru": "Полусладкий сидр. Вкусы на выбор: темная вишня, лесные ягоды или яблоко (0,75 л)",
-                "kk": "Жартылай тәтті сидр. Таңдауыңызша дәмдер: қара шие, орман жидектері және алма (0,75 л)",
-                "en": "Semi-sweet cider. Choice of flavors: dark cherry, wild berries or apple (0.75 l)"
-              },
-              "variants": [
-                {
-                  "label": "0,45 {l}",
-                  "basePrice": 1500
-                },
-                {
-                  "label": "0,75 {l}",
-                  "basePrice": 3000
-                }
-              ]
-            },
-            {
-              "name": {
-                "ru": "Сидр White Phoenix безалкогольный",
-                "kk": "White Phoenix алкогольсіз сидры",
-                "en": "White Phoenix non-alcoholic cider"
-              },
-              "basePrice": 1300
+              "basePrice": 1990
             }
           ]
         },
         {
           "id": "liqueurs",
           "title": {
-            "ru": "Ликеры и аперитивы",
-            "kk": "Ликерлер мен аперитивтер",
-            "en": "Liqueurs and aperitifs"
+            "ru": "Ликеры",
+            "kk": "Ликерлер",
+            "en": "Liqueurs"
           },
           "items": [
-            {
-              "name": {
-                "ru": "MARTINI Bianco",
-                "kk": "MARTINI Bianco",
-                "en": "MARTINI Bianco"
-              },
-              "description": {
-                "ru": "0,1 л",
-                "kk": "0,1 л",
-                "en": "0.1 l"
-              },
-              "basePrice": 1500,
-              "photo": "images/bar.liqueurs.0.webp"
-            },
-            {
-              "name": {
-                "ru": "MARTINI Fiero",
-                "kk": "MARTINI Fiero",
-                "en": "MARTINI Fiero"
-              },
-              "basePrice": 1900,
-              "photo": "images/bar.liqueurs.1.webp"
-            },
-            {
-              "name": {
-                "ru": "MARTINI Rosso",
-                "kk": "MARTINI Rosso",
-                "en": "MARTINI Rosso"
-              },
-              "basePrice": 1300,
-              "photo": "images/bar.liqueurs.2.webp"
-            },
-            {
-              "name": {
-                "ru": "MARTINI RISERVA Bitter",
-                "kk": "MARTINI RISERVA Bitter",
-                "en": "MARTINI RISERVA Bitter"
-              },
-              "basePrice": 2100,
-              "photo": "images/bar.liqueurs.3.webp"
-            },
-            {
-              "name": {
-                "ru": "Baileys",
-                "kk": "Baileys",
-                "en": "Baileys"
-              },
-              "basePrice": 1800,
-              "photo": "images/bar.liqueurs.4.webp"
-            },
             {
               "name": {
                 "ru": "Jägermeister",
                 "kk": "Jägermeister",
                 "en": "Jägermeister"
               },
-              "basePrice": 1600,
+              "basePrice": 2290,
               "photo": "images/bar.liqueurs.5.webp"
+            },
+            {
+              "name": {
+                "ru": "Malibu",
+                "kk": "Malibu",
+                "en": "Malibu"
+              },
+              "basePrice": 2680
+            },
+            {
+              "name": {
+                "ru": "Kahlúa",
+                "kk": "Kahlúa",
+                "en": "Kahlúa"
+              },
+              "basePrice": 3070
             }
           ]
         },
@@ -2998,11 +2890,11 @@
           "items": [
             {
               "name": {
-                "ru": "Арарат 5*",
-                "kk": "Арарат 5*",
-                "en": "Ararat 5*"
+                "ru": "Арарат 5 лет",
+                "kk": "Арарат 5 жыл",
+                "en": "Ararat 5 YO"
               },
-              "basePrice": 1400,
+              "basePrice": 2500,
               "photo": "images/bar.cognac.0.webp"
             },
             {
@@ -3011,26 +2903,16 @@
                 "kk": "Martell VSOP",
                 "en": "Martell VSOP"
               },
-              "basePrice": 4450,
+              "basePrice": 6860,
               "photo": "images/bar.cognac.1.webp"
             },
             {
               "name": {
-                "ru": "Martell VS",
-                "kk": "Martell VS",
-                "en": "Martell VS"
+                "ru": "Martell XO",
+                "kk": "Martell XO",
+                "en": "Martell XO"
               },
-              "basePrice": 3400,
-              "photo": "images/bar.cognac.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Женис",
-                "kk": "Жеңіс",
-                "en": "Zhenis"
-              },
-              "basePrice": 3300,
-              "photo": "images/bar.cognac.3.webp"
+              "basePrice": 19120
             }
           ]
         },
@@ -3044,30 +2926,19 @@
           "items": [
             {
               "name": {
-                "ru": "BACARDI Carta Blanca",
-                "kk": "BACARDI Carta Blanca",
-                "en": "BACARDI Carta Blanca"
+                "ru": "Havana Club 3 YO",
+                "kk": "Havana Club 3 YO",
+                "en": "Havana Club 3 YO"
               },
-              "basePrice": 1350,
-              "photo": "images/bar.rum.0.webp"
+              "basePrice": 1590
             },
             {
               "name": {
-                "ru": "BACARDI Carta Negra",
-                "kk": "BACARDI Carta Negra",
-                "en": "BACARDI Carta Negra"
+                "ru": "Havana Club 7 YO",
+                "kk": "Havana Club 7 YO",
+                "en": "Havana Club 7 YO"
               },
-              "basePrice": 1350,
-              "photo": "images/bar.rum.1.webp"
-            },
-            {
-              "name": {
-                "ru": "OAKHEART",
-                "kk": "OAKHEART",
-                "en": "OAKHEART"
-              },
-              "basePrice": 1150,
-              "photo": "images/bar.rum.2.webp"
+              "basePrice": 2890
             }
           ]
         },
@@ -3081,48 +2952,86 @@
           "items": [
             {
               "name": {
-                "ru": "Jameson",
-                "kk": "Jameson",
-                "en": "Jameson"
+                "ru": "Grant’s Triple Wood",
+                "kk": "Grant’s Triple Wood",
+                "en": "Grant’s Triple Wood"
               },
-              "basePrice": 1800,
+              "basePrice": 2400
+            },
+            {
+              "name": {
+                "ru": "Tullamore D.E.W.",
+                "kk": "Tullamore D.E.W.",
+                "en": "Tullamore D.E.W."
+              },
+              "basePrice": 2400
+            },
+            {
+              "name": {
+                "ru": "Four Roses",
+                "kk": "Four Roses",
+                "en": "Four Roses"
+              },
+              "basePrice": 2430,
+              "photo": "images/bar.whisky.6.webp"
+            },
+            {
+              "name": {
+                "ru": "The Famous Grouse",
+                "kk": "The Famous Grouse",
+                "en": "The Famous Grouse"
+              },
+              "basePrice": 2640
+            },
+            {
+              "name": {
+                "ru": "Ballantine’s, 50 мл",
+                "kk": "Ballantine’s, 50 мл",
+                "en": "Ballantine’s, 50 ml"
+              },
+              "basePrice": 2750
+            },
+            {
+              "name": {
+                "ru": "Jameson, 50 мл",
+                "kk": "Jameson, 50 мл",
+                "en": "Jameson, 50 ml"
+              },
+              "basePrice": 2975,
               "photo": "images/bar.whisky.0.webp"
             },
             {
               "name": {
-                "ru": "Jack Daniel’s",
-                "kk": "Jack Daniel’s",
-                "en": "Jack Daniel’s"
+                "ru": "Jameson Triple Triple",
+                "kk": "Jameson Triple Triple",
+                "en": "Jameson Triple Triple"
               },
-              "basePrice": 2250,
+              "basePrice": 3300
+            },
+            {
+              "name": {
+                "ru": "Jack Daniel’s Old No. 7",
+                "kk": "Jack Daniel’s Old No. 7",
+                "en": "Jack Daniel’s Old No. 7"
+              },
+              "basePrice": 3320,
               "photo": "images/bar.whisky.1.webp"
             },
             {
               "name": {
-                "ru": "Glenfiddich 12YO",
-                "kk": "Glenfiddich 12YO",
-                "en": "Glenfiddich 12YO"
+                "ru": "Jameson Black Barrel",
+                "kk": "Jameson Black Barrel",
+                "en": "Jameson Black Barrel"
               },
-              "basePrice": 4800,
-              "photo": "images/bar.whisky.2.webp"
+              "basePrice": 3800
             },
             {
               "name": {
-                "ru": "Glenlivet 12YO",
-                "kk": "Glenlivet 12YO",
-                "en": "Glenlivet 12YO"
+                "ru": "Deacon Scotch",
+                "kk": "Deacon Scotch",
+                "en": "Deacon Scotch"
               },
-              "basePrice": 5200,
-              "photo": "images/bar.whisky.3.webp"
-            },
-            {
-              "name": {
-                "ru": "Chivas Regal 12YO",
-                "kk": "Chivas Regal 12YO",
-                "en": "Chivas Regal 12YO"
-              },
-              "basePrice": 2600,
-              "photo": "images/bar.whisky.4.webp"
+              "basePrice": 3955
             },
             {
               "name": {
@@ -3130,25 +3039,40 @@
                 "kk": "Monkey Shoulder",
                 "en": "Monkey Shoulder"
               },
-              "basePrice": 3400
+              "basePrice": 4425
             },
             {
               "name": {
-                "ru": "Four Roses Original",
-                "kk": "Four Roses Original",
-                "en": "Four Roses Original"
+                "ru": "Gentleman Jack",
+                "kk": "Gentleman Jack",
+                "en": "Gentleman Jack"
               },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1900
-                },
-                {
-                  "label": "0,7 {l}",
-                  "basePrice": 26600
-                }
-              ],
-              "photo": "images/bar.whisky.6.webp"
+              "basePrice": 5020
+            },
+            {
+              "name": {
+                "ru": "Chivas Regal 12 YO",
+                "kk": "Chivas Regal 12 YO",
+                "en": "Chivas Regal 12 YO"
+              },
+              "basePrice": 5200,
+              "photo": "images/bar.whisky.4.webp"
+            },
+            {
+              "name": {
+                "ru": "Aberlour 12 YO",
+                "kk": "Aberlour 12 YO",
+                "en": "Aberlour 12 YO"
+              },
+              "basePrice": 6030
+            },
+            {
+              "name": {
+                "ru": "Chivas Regal 18 YO",
+                "kk": "Chivas Regal 18 YO",
+                "en": "Chivas Regal 18 YO"
+              },
+              "basePrice": 8200
             }
           ]
         },
@@ -3162,252 +3086,44 @@
           "items": [
             {
               "name": {
-                "ru": "Qazaq eli nomad select",
-                "kk": "Qazaq eli nomad select",
-                "en": "Qazaq eli nomad select"
+                "ru": "Finlandia",
+                "kk": "Finlandia",
+                "en": "Finlandia"
               },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1200
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 11500
-                }
-              ],
-              "photo": "images/bar.vodka.0.webp"
+              "basePrice": 1990
             },
             {
               "name": {
-                "ru": "Kyzylzhar PLATINUM",
-                "kk": "Kyzylzhar PLATINUM",
-                "en": "Kyzylzhar PLATINUM"
+                "ru": "Absolut",
+                "kk": "Absolut",
+                "en": "Absolut"
               },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1600
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 15000
-                }
-              ],
-              "photo": "images/bar.vodka.1.webp"
-            },
-            {
-              "name": {
-                "ru": "Kyzylzhar GOLD",
-                "kk": "Kyzylzhar GOLD",
-                "en": "Kyzylzhar GOLD"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1450
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 14000
-                }
-              ],
-              "photo": "images/bar.vodka.2.webp"
-            },
-            {
-              "name": {
-                "ru": "Kyzylzhar Legend of Kazakhstan",
-                "kk": "Kyzylzhar Legend of Kazakhstan",
-                "en": "Kyzylzhar Legend of Kazakhstan"
-              },
-              "variants": [
-                {
-                  "label": "0,1 {l}",
-                  "basePrice": 1500
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 6300
-                },
-                {
-                  "label": "0,7 {l}",
-                  "basePrice": 8800
-                }
-              ],
-              "photo": "images/bar.vodka.3.webp"
-            },
-            {
-              "name": {
-                "ru": "Nemiroff De Luxe",
-                "kk": "Nemiroff De Luxe",
-                "en": "Nemiroff De Luxe"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1200
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 11300
-                }
-              ],
-              "photo": "images/bar.vodka.4.webp"
-            },
-            {
-              "name": {
-                "ru": "Absolut Blue",
-                "kk": "Absolut Blue",
-                "en": "Absolut Blue"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1450
-                },
-                {
-                  "label": "1 {l}",
-                  "basePrice": 22300
-                }
-              ],
+              "basePrice": 2140,
               "photo": "images/bar.vodka.5.webp"
             },
             {
               "name": {
-                "ru": "Хортица ice",
-                "kk": "Хортица ice",
-                "en": "Khortytsa ice"
+                "ru": "Русский Стандарт",
+                "kk": "Русский Стандарт",
+                "en": "Russian Standard"
               },
-              "variants": [
-                {
-                  "label": "0,1 {l}",
-                  "basePrice": 1200
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 5600
-                }
-              ],
-              "photo": "images/bar.vodka.6.webp"
+              "basePrice": 2240
             },
             {
               "name": {
-                "ru": "Хортица Deluxe",
-                "kk": "Хортица Deluxe",
-                "en": "Khortytsa Deluxe"
+                "ru": "Reyka",
+                "kk": "Reyka",
+                "en": "Reyka"
               },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1100
-                },
-                {
-                  "label": "0,75 {l}",
-                  "basePrice": 10000
-                }
-              ],
-              "photo": "images/bar.vodka.7.webp"
+              "basePrice": 2860
             },
             {
               "name": {
-                "ru": "Fortuna organic",
-                "kk": "Fortuna organic",
-                "en": "Fortuna organic"
+                "ru": "Absolut Elyx",
+                "kk": "Absolut Elyx",
+                "en": "Absolut Elyx"
               },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1800
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 16500
-                },
-                {
-                  "label": "0,7 {l}",
-                  "basePrice": 21800
-                }
-              ],
-              "photo": "images/bar.vodka.8.webp"
-            },
-            {
-              "name": {
-                "ru": "Romanov",
-                "kk": "Romanov",
-                "en": "Romanov"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 900
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 8100
-                }
-              ],
-              "photo": "images/bar.vodka.9.webp"
-            },
-            {
-              "name": {
-                "ru": "Grey Goose",
-                "kk": "Grey Goose",
-                "en": "Grey Goose"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 2400
-                },
-                {
-                  "label": "0,7 {l}",
-                  "basePrice": 32500
-                }
-              ]
-            },
-            {
-              "name": {
-                "ru": "LEX by Nemiroff",
-                "kk": "LEX by Nemiroff",
-                "en": "LEX by Nemiroff"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 2750
-                },
-                {
-                  "label": "0,7 {l}",
-                  "basePrice": 37500
-                }
-              ],
-              "photo": "images/bar.vodka.11.webp"
-            },
-            {
-              "name": {
-                "ru": "Alexander I Romanov",
-                "kk": "Alexander I Romanov",
-                "en": "Alexander I Romanov"
-              },
-              "basePrice": 18700,
-              "photo": "images/bar.vodka.12.webp"
-            },
-            {
-              "name": {
-                "ru": "Арктика",
-                "kk": "Арктика",
-                "en": "Arktika"
-              },
-              "variants": [
-                {
-                  "label": "0,05 {l}",
-                  "basePrice": 1150
-                },
-                {
-                  "label": "0,5 {l}",
-                  "basePrice": 11500
-                }
-              ]
+              "basePrice": 3720
             }
           ]
         },
@@ -3425,8 +3141,32 @@
                 "kk": "Beefeater",
                 "en": "Beefeater"
               },
-              "basePrice": 1850,
+              "basePrice": 1800,
               "photo": "images/bar.gin.0.webp"
+            },
+            {
+              "name": {
+                "ru": "Malfy Original",
+                "kk": "Malfy Original",
+                "en": "Malfy Original"
+              },
+              "basePrice": 2670
+            },
+            {
+              "name": {
+                "ru": "Hendrick’s",
+                "kk": "Hendrick’s",
+                "en": "Hendrick’s"
+              },
+              "basePrice": 4790
+            },
+            {
+              "name": {
+                "ru": "Apother Hendrick’s",
+                "kk": "Apother Hendrick’s",
+                "en": "Apother Hendrick’s"
+              },
+              "basePrice": 4800
             }
           ]
         },
@@ -3440,92 +3180,37 @@
           "items": [
             {
               "name": {
-                "ru": "Olmeca blanco",
-                "kk": "Olmeca blanco",
-                "en": "Olmeca blanco"
+                "ru": "Olmeca Silver",
+                "kk": "Olmeca Silver",
+                "en": "Olmeca Silver"
               },
-              "basePrice": 1700,
+              "basePrice": 1920,
               "photo": "images/bar.tequila.0.webp"
             },
             {
               "name": {
-                "ru": "Olmeca gold",
-                "kk": "Olmeca gold",
-                "en": "Olmeca gold"
+                "ru": "Olmeca Gold",
+                "kk": "Olmeca Gold",
+                "en": "Olmeca Gold"
               },
-              "basePrice": 1700,
+              "basePrice": 1990,
               "photo": "images/bar.tequila.1.webp"
-            }
-          ]
-        },
-        {
-          "id": "tobacco",
-          "title": {
-            "ru": "Табачные изделия",
-            "kk": "Темекі бұйымдары",
-            "en": "Tobacco"
-          },
-          "items": [
-            {
-              "name": {
-                "ru": "Стики Winston для устройства Ploom",
-                "kk": "Ploom құрылғысына арналған Winston стиктері",
-                "en": "Winston sticks for Ploom"
-              },
-              "description": {
-                "ru": "Winston Purple Option, Winston Green Option, Winston Baize Option, Winston Ruby Option, Winston Amarillo, Winston Gold.",
-                "kk": "Winston Purple Option, Winston Green Option, Winston Baize Option, Winston Ruby Option, Winston Amarillo, Winston Gold.",
-                "en": "Winston Purple Option, Winston Green Option, Winston Baize Option, Winston Ruby Option, Winston Amarillo, Winston Gold."
-              },
-              "basePrice": 2200
             },
             {
               "name": {
-                "ru": "WINSTON XSTYLE CASTER BANAN",
-                "kk": "WINSTON XSTYLE CASTER BANAN",
-                "en": "WINSTON XSTYLE CASTER BANAN"
+                "ru": "El Jimador Blanco",
+                "kk": "El Jimador Blanco",
+                "en": "El Jimador Blanco"
               },
-              "basePrice": 2300
+              "basePrice": 2990
             },
             {
               "name": {
-                "ru": "WINSTON XSTYLE SILVER",
-                "kk": "WINSTON XSTYLE SILVER",
-                "en": "WINSTON XSTYLE SILVER"
+                "ru": "El Jimador Reposado",
+                "kk": "El Jimador Reposado",
+                "en": "El Jimador Reposado"
               },
-              "basePrice": 2250
-            },
-            {
-              "name": {
-                "ru": "WINSTON SUPERSLIMS",
-                "kk": "WINSTON SUPERSLIMS",
-                "en": "WINSTON SUPERSLIMS"
-              },
-              "basePrice": 2250
-            },
-            {
-              "name": {
-                "ru": "RICHMOND GOLD EDITION",
-                "kk": "RICHMOND GOLD EDITION",
-                "en": "RICHMOND GOLD EDITION"
-              },
-              "basePrice": 2500
-            },
-            {
-              "name": {
-                "ru": "RICHMOND RED EDITION",
-                "kk": "RICHMOND RED EDITION",
-                "en": "RICHMOND RED EDITION"
-              },
-              "basePrice": 2500
-            },
-            {
-              "name": {
-                "ru": "RICHMOND ROYAL EDITION",
-                "kk": "RICHMOND ROYAL EDITION",
-                "en": "RICHMOND ROYAL EDITION"
-              },
-              "basePrice": 2500
+              "basePrice": 3220
             }
           ]
         }
