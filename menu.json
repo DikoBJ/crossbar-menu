@@ -3202,6 +3202,37 @@
               },
               "basePrice": 2199,
               "unit": "portion"
+            },
+            {
+              "name": {
+                "ru": "Kyzylzhar Legend of Kazakhstan",
+                "kk": "Kyzylzhar Legend of Kazakhstan",
+                "en": "Kyzylzhar Legend of Kazakhstan"
+              },
+              "variants": [
+                {
+                  "label": "100 {g}",
+                  "basePrice": 1500
+                },
+                {
+                  "label": {
+                    "ru": "Бутылка 0,5 {l}",
+                    "kk": "Бөтелке 0,5 {l}",
+                    "en": "Bottle 0,5 {l}"
+                  },
+                  "basePrice": 6300
+                },
+                {
+                  "label": {
+                    "ru": "Бутылка 0,7 {l}",
+                    "kk": "Бөтелке 0,7 {l}",
+                    "en": "Bottle 0,7 {l}"
+                  },
+                  "basePrice": 8800
+                }
+              ],
+              "photo": "images/bar.vodka.3.webp",
+              "unit": "portion"
             }
           ]
         },
