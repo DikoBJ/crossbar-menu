@@ -3233,6 +3233,29 @@
               ],
               "photo": "images/bar.vodka.3.webp",
               "unit": "portion"
+            },
+            {
+              "name": {
+                "ru": "Серебрянка",
+                "kk": "Серебрянка",
+                "en": "Serebryanka"
+              },
+              "variants": [
+                {
+                  "label": "0,05 {l}",
+                  "basePrice": 700
+                },
+                {
+                  "label": {
+                    "ru": "Бутылка 0,5 {l}",
+                    "kk": "Бөтелке 0,5 {l}",
+                    "en": "Bottle 0,5 {l}"
+                  },
+                  "basePrice": 5900
+                }
+              ],
+              "photo": "images/bar.vodka.13.webp",
+              "unit": "portion"
             }
           ]
         },
