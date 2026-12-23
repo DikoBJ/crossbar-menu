@@ -359,6 +359,21 @@ byId("menu-tabs").addEventListener("click", (event) => {
 const dishCard = byId("dish-card");
 const CLOSE_LABEL = { ru: "Закрыть", kk: "Жабу", en: "Close" };
 
+// Stops the page behind the card from scrolling.
+// On computers this hides the scrollbar, so the same space is kept empty
+// on the right. Without it the whole page would jump sideways.
+function lockPage() {
+  const root = document.documentElement;
+  root.style.setProperty("--scrollbar-gap", window.innerWidth - root.clientWidth + "px");
+  root.style.overflow = "hidden";
+}
+
+function unlockPage() {
+  const root = document.documentElement;
+  root.style.overflow = "";
+  root.style.removeProperty("--scrollbar-gap");
+}
+
 function openDishCard(dish, element, section) {
   const photo = byId("dish-card-photo");
   if (dish.photo) {
@@ -380,7 +395,7 @@ function openDishCard(dish, element, section) {
 
   dishCard.scrollTop = 0;
   dishCard.showModal();
-  document.documentElement.style.overflow = "hidden";   // page behind stays still
+  lockPage();                                            // page behind stays still
   history.pushState({ dishCard: true }, "");             // so Back closes the card
 
   track("dish_open", {
@@ -405,12 +420,14 @@ dishCard.addEventListener("click", (event) => {
 
 // Phone's Back button
 window.addEventListener("popstate", () => {
-  if (dishCard.open) dishCard.close();
+  if (!dishCard.open) return;
+  dishCard.close();
+  unlockPage();
 });
 
 // Runs however it was closed (X, outside, Esc, Back)
 dishCard.addEventListener("close", () => {
-  document.documentElement.style.overflow = "";
+  unlockPage();
   if (history.state && history.state.dishCard) history.back();
 });
 

@@ -48,6 +48,9 @@
   box-sizing: border-box;
   padding-top: var(--safe-top);
   padding-bottom: var(--safe-bottom);
+
+  /* Width of the scrollbar while a dish card is open (set by app.js) */
+  padding-right: var(--scrollbar-gap, 0px);
 }
 
 
@@ -547,6 +550,11 @@ img.dish__photo {
     box-shadow: 0 20px 60px rgb(0 0 0 / 0.5);
   }
 
+  /* Just fades in. The slide up is only for phones. */
+  .dish-card[open] {
+    animation-name: fade-in;
+  }
+
   .dish-card__body {
     padding: 22px 28px 28px;
   }
@@ -560,7 +568,7 @@ img.dish__photo {
 
 .to-top {
   position: fixed;
-  right: max(16px, calc((100vw - var(--content-width)) / 2 - 64px));
+  right: calc(max(16px, (100vw - var(--content-width)) / 2 - 64px) + var(--scrollbar-gap, 0px));
   bottom: calc(20px + var(--safe-bottom));
   z-index: 30;
   display: grid;
