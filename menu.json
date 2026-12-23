@@ -91,6 +91,11 @@
         "ru": "порц.",
         "kk": "порц.",
         "en": "serving"
+      },
+      "teapot": {
+        "ru": "чайник",
+        "kk": "шәйнек",
+        "en": "teapot"
       }
     }
   },
@@ -2017,7 +2022,7 @@
                 "en": "1 l"
               },
               "basePrice": 1050,
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2031,7 +2036,7 @@
                 "en": "1 l"
               },
               "basePrice": 1050,
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2041,7 +2046,7 @@
               },
               "basePrice": 2200,
               "photo": "images/bar.coffee-tea.10.webp",
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2051,7 +2056,7 @@
               },
               "basePrice": 2200,
               "photo": "images/bar.coffee-tea.11.webp",
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2066,7 +2071,7 @@
               },
               "basePrice": 2200,
               "photo": "images/bar.coffee-tea.12.webp",
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2076,7 +2081,7 @@
               },
               "basePrice": 2200,
               "photo": "images/bar.coffee-tea.13.webp",
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2086,7 +2091,7 @@
               },
               "basePrice": 2200,
               "photo": "images/bar.coffee-tea.14.webp",
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2095,7 +2100,7 @@
                 "en": "Wild cherry tea"
               },
               "basePrice": 2200,
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
@@ -2104,7 +2109,7 @@
                 "en": "Thyme tea"
               },
               "basePrice": 2200,
-              "unit": "portion"
+              "unit": "teapot"
             },
             {
               "name": {
