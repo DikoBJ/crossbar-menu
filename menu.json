@@ -1934,15 +1934,6 @@
             },
             {
               "name": {
-                "ru": "Большой капучино",
-                "kk": "Үлкен капучино",
-                "en": "Large cappuccino"
-              },
-              "basePrice": 1050,
-              "unit": "portion"
-            },
-            {
-              "name": {
                 "ru": "Латте",
                 "kk": "Латте",
                 "en": "Latte"
@@ -1997,30 +1988,11 @@
             },
             {
               "name": {
-                "ru": "Кофе с Baileys",
-                "kk": "Baileys қосылған кофе",
-                "en": "Coffee with Baileys"
-              },
-              "basePrice": 2150,
-              "unit": "portion"
-            },
-            {
-              "name": {
                 "ru": "Ирландский кофе",
                 "kk": "Ирланд кофесі",
                 "en": "Irish coffee"
               },
               "basePrice": 2150,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Молочные коктейли в ассортименте",
-                "kk": "Сүт коктейльдері (түрлі дәмде)",
-                "en": "Milkshakes, assorted"
-              },
-              "basePrice": 2200,
-              "photo": "images/bar.soft-drinks.11.webp",
               "unit": "portion"
             }
           ]
@@ -2193,9 +2165,9 @@
         {
           "id": "lemonades",
           "title": {
-            "ru": "Лимонады и смузи",
-            "kk": "Лимонадтар мен смузи",
-            "en": "Lemonades and smoothies"
+            "ru": "Лимонады",
+            "kk": "Лимонадтар",
+            "en": "Lemonades"
           },
           "items": [
             {
@@ -2332,24 +2304,6 @@
             },
             {
               "name": {
-                "ru": "Манго шейк",
-                "kk": "Манго шейк",
-                "en": "Mango shake"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Ягодный смузи",
-                "kk": "Жидек смузиі",
-                "en": "Berry smoothie"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
                 "ru": "Айс-ти 0,5 л в ассортименте",
                 "kk": "Айс-ти 0,5 л (түрлі дәмде)",
                 "en": "Iced tea 0.5 l, assorted"
@@ -2446,15 +2400,6 @@
             },
             {
               "name": {
-                "ru": "Лимонад «Тархун»",
-                "kk": "«Тархун» лимонады",
-                "en": "Tarragon lemonade"
-              },
-              "basePrice": 1490,
-              "unit": "portion"
-            },
-            {
-              "name": {
                 "ru": "Набеглави",
                 "kk": "Набеглави",
                 "en": "Nabeglavi"
@@ -2497,10 +2442,6 @@
                   "basePrice": 1300
                 },
                 {
-                  "label": "0,45 {l}",
-                  "basePrice": 1500
-                },
-                {
                   "label": "0,75 {l}",
                   "basePrice": 2500
                 },
@@ -2533,32 +2474,12 @@
             },
             {
               "name": {
-                "ru": "Джин-тоник",
-                "kk": "Джин-тоник",
-                "en": "Gin & tonic"
-              },
-              "basePrice": 3500,
-              "photo": "images/bar.cocktails.14.webp",
-              "unit": "portion"
-            },
-            {
-              "name": {
                 "ru": "Космополитен",
                 "kk": "Космополитен",
                 "en": "Cosmopolitan"
               },
               "basePrice": 3500,
               "photo": "images/bar.cocktails.6.webp",
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Кровавая Мэри",
-                "kk": "Қанды Мэри",
-                "en": "Bloody Mary"
-              },
-              "basePrice": 3500,
-              "photo": "images/bar.cocktails.16.webp",
               "unit": "portion"
             },
             {
@@ -2582,36 +2503,9 @@
             },
             {
               "name": {
-                "ru": "Май-тай",
-                "kk": "Май-тай",
-                "en": "Mai tai"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
                 "ru": "Негрони",
                 "kk": "Негрони",
                 "en": "Negroni"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Секс на пляже",
-                "kk": "Жағажайдағы секс",
-                "en": "Sex on the beach"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Текила санрайз",
-                "kk": "Текила санрайз",
-                "en": "Tequila sunrise"
               },
               "basePrice": 3500,
               "unit": "portion"
@@ -2623,34 +2517,6 @@
                 "en": "Whisky sour"
               },
               "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Черный русский",
-                "kk": "Қара орыс",
-                "en": "Black Russian"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "Текила бланко",
-                "kk": "Текила бланко",
-                "en": "Tequila blanco"
-              },
-              "basePrice": 3500,
-              "unit": "portion"
-            },
-            {
-              "name": {
-                "ru": "B-52 (шот)",
-                "kk": "B-52 (шот)",
-                "en": "B-52 (shot)"
-              },
-              "basePrice": 2400,
-              "photo": "images/bar.cocktails.11.webp",
               "unit": "portion"
             }
           ]
