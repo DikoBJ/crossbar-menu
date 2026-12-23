@@ -2404,7 +2404,7 @@
               },
               "basePrice": 1100,
               "photo": "images/bar.soft-drinks.1.webp",
-              "unit": "portion"
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2414,7 +2414,25 @@
               },
               "basePrice": 1200,
               "photo": "images/bar.soft-drinks.9.webp",
-              "unit": "portion"
+              "unit": "pcs"
+            },
+            {
+              "name": {
+                "ru": "Coca-Cola Zero 0,45 л",
+                "kk": "Coca-Cola Zero 0,45 л",
+                "en": "Coca-Cola Zero 0.45 l"
+              },
+              "basePrice": 1200,
+              "unit": "pcs"
+            },
+            {
+              "name": {
+                "ru": "Fanta 0,25 л",
+                "kk": "Fanta 0,25 л",
+                "en": "Fanta 0.25 l"
+              },
+              "basePrice": 1200,
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2424,7 +2442,7 @@
               },
               "basePrice": 1200,
               "photo": "images/bar.soft-drinks.10.webp",
-              "unit": "portion"
+              "unit": "pcs"
             },
             {
               "name": {
@@ -2915,6 +2933,15 @@
             },
             {
               "name": {
+                "ru": "Paulaner (бутылочное)",
+                "kk": "Paulaner (бөтелкедегі сыра)",
+                "en": "Paulaner (bottled)"
+              },
+              "basePrice": 2999,
+              "unit": "pcs"
+            },
+            {
+              "name": {
                 "ru": "Belhaven Black",
                 "kk": "Belhaven Black",
                 "en": "Belhaven Black"
@@ -2933,12 +2960,39 @@
             },
             {
               "name": {
+                "ru": "Peroni Nastro Azzurro",
+                "kk": "Peroni Nastro Azzurro",
+                "en": "Peroni Nastro Azzurro"
+              },
+              "basePrice": 2599,
+              "unit": "pcs"
+            },
+            {
+              "name": {
+                "ru": "Peroni безалкогольное",
+                "kk": "Peroni алкогольсіз",
+                "en": "Peroni non-alcoholic"
+              },
+              "basePrice": 2599,
+              "unit": "pcs"
+            },
+            {
+              "name": {
+                "ru": "Казбек Бавария (бутылочное)",
+                "kk": "Казбек Бавария (бөтелкедегі сыра)",
+                "en": "Kazbek Bavaria (bottled)"
+              },
+              "basePrice": 1100,
+              "unit": "pcs"
+            },
+            {
+              "name": {
                 "ru": "Сидр безалкогольный",
                 "kk": "Алкогольсіз сидр",
                 "en": "Non-alcoholic cider"
               },
               "basePrice": 1990,
-              "unit": "portion"
+              "unit": "pcs"
             }
           ]
         },
@@ -3060,6 +3114,15 @@
                 "ru": "Grant’s Triple Wood",
                 "kk": "Grant’s Triple Wood",
                 "en": "Grant’s Triple Wood"
+              },
+              "basePrice": 1599,
+              "unit": "portion"
+            },
+            {
+              "name": {
+                "ru": "Royal Stag",
+                "kk": "Royal Stag",
+                "en": "Royal Stag"
               },
               "basePrice": 1599,
               "unit": "portion"
@@ -3193,6 +3256,16 @@
               },
               "basePrice": 3999,
               "unit": "portion"
+            },
+            {
+              "name": {
+                "ru": "Glenfiddich 12 YO",
+                "kk": "Glenfiddich 12 YO",
+                "en": "Glenfiddich 12 YO"
+              },
+              "basePrice": 4800,
+              "photo": "images/bar.whisky.2.webp",
+              "unit": "portion"
             }
           ]
         },
@@ -3211,6 +3284,15 @@
                 "en": "Finlandia"
               },
               "basePrice": 1699,
+              "unit": "portion"
+            },
+            {
+              "name": {
+                "ru": "Finlandia в ассортименте",
+                "kk": "Finlandia ассортиментте",
+                "en": "Finlandia flavoured, assorted"
+              },
+              "basePrice": 1999,
               "unit": "portion"
             },
             {
